@@ -61,7 +61,7 @@
       "name": "Eli Gifford – Class of 2028 Kicker, Ida B. Wells HS (Portland, Oregon)",
       "inLanguage": "en-US",
       "dateCreated": "2026-11-23",
-      "dateModified": "2026-12-02",
+      "dateModified": "2026-12-05",
       "mainEntity": {"@id": "https://giffordeli1.github.io/#eli"},
       "primaryImageOfPage": {"@type": "ImageObject", "url": "https://giffordeli1.github.io/eli-gifford-kicker-class-of-2028-ida-b-wells.jpg", "width": 1200, "height": 630}
     },
@@ -91,11 +91,12 @@
         "Wells Special Teams Player of the Year (2026)",
         "Wells single-season record: 40 touchbacks (2026)",
         "Chris Sailer Kicking: 4.5 stars, Top 25 kicker in the Class of 2028 (December 2026)",
+        "Field goal competition winner, Kohl's Kicking 2026 Cali Winter Showcase (December 2026)",
         "Field goal co-champion, Chris Sailer Kicking Southern California Fall Camp (October 2026)",
         "Kicker MVP, Northwest Showcase at Western Oregon University (June 2026)",
         "PIL all-league honorable mention (2026)"
       ],
-      "subjectOf": [{"@id": "https://giffordeli1.github.io/#reel"}, {"@type": "NewsArticle", "headline": "MVPs from the 2026 Northwest Showcase at Western Oregon University", "url": "https://www.on3.com/rivals/news/mvps-from-the-2026-northwest-showcase-at-western-oregon-university/", "publisher": {"@type": "Organization", "name": "On3"}}],
+      "subjectOf": [{"@id": "https://giffordeli1.github.io/#reel"}, {"@id": "https://giffordeli1.github.io/#kohls-57"}, {"@type": "NewsArticle", "headline": "MVPs from the 2026 Northwest Showcase at Western Oregon University", "url": "https://www.on3.com/rivals/news/mvps-from-the-2026-northwest-showcase-at-western-oregon-university/", "publisher": {"@type": "Organization", "name": "On3"}}],
       "sameAs": [
         "https://www.maxpreps.com/or/portland/ida-b-wells-trojans/athletes/eli-gifford/?careerid=4153s4uo18766",
         "https://www.hudl.com/profile/27627693/eli-gifford",
@@ -129,6 +130,19 @@
       "duration": "PT1M31S",
       "embedUrl": "https://www.youtube-nocookie.com/embed/M8sH_aV6Lxw",
       "url": "https://www.youtube.com/watch?v=M8sH_aV6Lxw",
+      "about": {"@id": "https://giffordeli1.github.io/#eli"}
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://giffordeli1.github.io/#kohls-57",
+      "name": "Eli Gifford – 57-yard field goal, Kohl's Kicking 2026 Cali Winter Showcase",
+      "description": "Field goal competition winner, Kohl's Kicking 2026 Cali Winter Showcase, Los Angeles, California (Dec. 5, 2026). The kick in the video: a 57-yard field goal, made. From Kohl's Kicking's Instagram story of the event.",
+      "thumbnailUrl": "https://giffordeli1.github.io/eli-gifford-57-yard-field-goal-kohls-2026-poster.jpg",
+      "uploadDate": "2026-12-05T23:30:00-08:00",
+      "duration": "PT17S",
+      "contentUrl": "https://giffordeli1.github.io/eli-gifford-57-yard-field-goal-kohls-cali-winter-showcase-2026.mp4",
+      "width": 1080,
+      "height": 1920,
       "about": {"@id": "https://giffordeli1.github.io/#eli"}
     }
   ]
@@ -216,6 +230,11 @@
   .film .t span { color: var(--muted); }
   .more { margin: 12px 0 0; }
 
+  /* Camp film: a portrait clip beside its facts */
+  .clip { display: grid; grid-template-columns: minmax(0, 340px) 1fr; gap: 22px; align-items: start; }
+  .clip video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; border-radius: 10px; background: #000; }
+  @media (max-width: 640px) { .clip { grid-template-columns: 1fr; } .clip video { max-width: 360px; margin: 0 auto; } }
+
   .faq { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
   .faq h3 { font-size: 1.05rem; margin: 0 0 6px; }
   .faq p { margin: 0; }
@@ -241,7 +260,7 @@
   @media print {
     @page { margin: 14mm; }
     body { background: #fff; color: #000; font-size: 11pt; }
-    .skip, .cta, .play, .film img, .vcap, .contact .btn, .video { display: none !important; }
+    .skip, .cta, .play, .film img, .vcap, .contact .btn, .video, .clip video { display: none !important; }
     .hero { background: none; color: #000; }
     .hero .wrap { grid-template-columns: 1fr; padding: 0; }
     .hero .sub, .eyebrow, .over { color: #000; }
@@ -268,6 +287,7 @@
           <li><b>40</b> touchbacks in 2026, a Wells record</li>
           <li><b>Special Teams Player of the Year</b> Wells, 2026</li>
           <li><b>4.5<span aria-hidden="true">★</span><span class="vh"> stars</span> · Top 25</b> Class of 2028, Chris Sailer Kicking</li>
+          <li><b>FG winner</b> Kohl's Cali Winter Showcase, 2026</li>
           <li><b>55 &amp; 60</b> FGs made, CSK camp</li>
           <li><b>K MVP</b> 2026 Northwest Showcase</li>
           <li><b>6'1"</b> 190 lb</li>
@@ -290,6 +310,22 @@
   </section>
 
   <div class="wrap content">
+    <section aria-labelledby="kohls-fg">
+      <p class="over">Camp film · Dec. 5, 2026</p>
+      <h2 id="kohls-fg">Field goal competition winner, 2026 Kohl's Cali Winter Showcase</h2>
+      <div class="clip card">
+        <video controls playsinline preload="none" width="1080" height="1920" poster="/eli-gifford-57-yard-field-goal-kohls-2026-poster.jpg" aria-describedby="kohls-fg-cap">
+          <source src="/eli-gifford-57-yard-field-goal-kohls-cali-winter-showcase-2026.mp4" type="video/mp4">
+          <a href="/eli-gifford-57-yard-field-goal-kohls-cali-winter-showcase-2026.mp4">The video (MP4, 37 MB)</a>
+        </video>
+        <div class="prose" id="kohls-fg-cap">
+          <p><b>The kick in the video: a 57-yard field goal, made.</b></p>
+          <p>Field goal competition winner, Kohl's Kicking 2026 Cali Winter Showcase, Los Angeles, California (Dec. 5, 2026).</p>
+          <p>Full-resolution video (1080 × 1920) from <a href="https://www.instagram.com/kohlskicking/">Kohl's Kicking's</a> Instagram story of the event. <a href="https://www.kohlskicking.com/player-profiles/eli-gifford">Kohl's Kicking profile</a></p>
+        </div>
+      </div>
+    </section>
+
     <section aria-labelledby="film">
       <p class="over">One play per clip</p>
       <h2 id="film">Game film</h2>
@@ -326,8 +362,8 @@
             <tr><th scope="row">Onside kicks</th><td>Two recovered by Wells in 2025: <a href="https://www.youtube.com/watch?v=JUkI8oi3Hp4">vs Grant</a> (Oct. 9) and vs Franklin (Oct. 3)</td></tr>
             <tr><th scope="row">Kicking since</th><td>August 2025: first football kick, at Wells kicker tryouts</td></tr>
             <tr><th scope="row">Rating</th><td><a href="https://www.chrissailerkicking.com/player-rankings/eli-gifford/kickers/2028">Chris Sailer Kicking: 4.5 stars, a Top 25 kicker in the Class of 2028</a> (December 2026)</td></tr>
-            <tr><th scope="row">Camps</th><td>Field goal co-champion, Chris Sailer Kicking Southern California Fall Camp, Los Angeles (Oct. 18, 2026). Charted kicks: 2 of 2 from 35, 40, 45 and 50 yards, then made from 55 and 60.<br>Chris Sailer Kicking Underclassmen Invitational, Los Angeles (June 27–28, 2026): first Chris Sailer Kicking rating, 4.5 stars.</td></tr>
-            <tr><th scope="row">Honors</th><td>Wells Special Teams Player of the Year (2026) · 40 touchbacks, a Wells single-season record (2026) · <a href="https://x.com/gifford_eli/status/2112338075049459743">Field goal co-champion, Chris Sailer Kicking Southern California Fall Camp</a> (Oct. 2026) · <a href="https://www.on3.com/rivals/news/mvps-from-the-2026-northwest-showcase-at-western-oregon-university/">Kicker MVP, Northwest Showcase at Western Oregon University</a> (June 2026) · PIL all-league honorable mention (2026)<a class="honor-img" href="https://x.com/gifford_eli/status/2112338075049459743"><img src="/eli-gifford-csk-fall-camp-fg-champion-2026.jpg" width="600" height="878" loading="lazy" decoding="async" alt="Chris Sailer Kicking's story from its 2026 Southern California Fall Camp: Eli Gifford in a Chris Sailer Kicking shirt holding a football, over the words: Congratulations to the 2026 Chris Sailer Kicking Southern CA Fall Camp Competition Champions... FG: Eli Gifford"></a></td></tr>
+            <tr><th scope="row">Camps</th><td>Field goal competition winner, Kohl's Kicking 2026 Cali Winter Showcase, Los Angeles (Dec. 5, 2026): <a href="#kohls-fg">a 57-yard field goal made, on video</a>.<br>Field goal co-champion, Chris Sailer Kicking Southern California Fall Camp, Los Angeles (Oct. 18, 2026). Charted kicks: 2 of 2 from 35, 40, 45 and 50 yards, then made from 55 and 60.<br>Chris Sailer Kicking Underclassmen Invitational, Los Angeles (June 27–28, 2026): first Chris Sailer Kicking rating, 4.5 stars.</td></tr>
+            <tr><th scope="row">Honors</th><td>Wells Special Teams Player of the Year (2026) · 40 touchbacks, a Wells single-season record (2026) · <a href="#kohls-fg">Field goal competition winner, Kohl's Kicking 2026 Cali Winter Showcase</a> (Dec. 2026) · <a href="https://x.com/gifford_eli/status/2112338075049459743">Field goal co-champion, Chris Sailer Kicking Southern California Fall Camp</a> (Oct. 2026) · <a href="https://www.on3.com/rivals/news/mvps-from-the-2026-northwest-showcase-at-western-oregon-university/">Kicker MVP, Northwest Showcase at Western Oregon University</a> (June 2026) · PIL all-league honorable mention (2026)<a class="honor-img" href="https://x.com/gifford_eli/status/2112338075049459743"><img src="/eli-gifford-csk-fall-camp-fg-champion-2026.jpg" width="600" height="878" loading="lazy" decoding="async" alt="Chris Sailer Kicking's story from its 2026 Southern California Fall Camp: Eli Gifford in a Chris Sailer Kicking shirt holding a football, over the words: Congratulations to the 2026 Chris Sailer Kicking Southern CA Fall Camp Competition Champions... FG: Eli Gifford"></a></td></tr>
           </table>
         </div>
         <div class="card">
@@ -346,7 +382,6 @@
       <h2 id="events">Upcoming events</h2>
       <div class="card">
         <table>
-          <tr><th scope="row">Dec. 5, 2026</th><td>Kohl's Kicking winter ranking event, Los Angeles, California</td></tr>
           <tr><th scope="row">Dec. 20, 2026</th><td>Chris Sailer Kicking ranking camp, Kirkland, Washington</td></tr>
           <tr><th scope="row">Jan. 15–16, 2027</th><td>Chris Sailer Kicking Vegas 49 National Showcase, Las Vegas, Nevada</td></tr>
         </table>
