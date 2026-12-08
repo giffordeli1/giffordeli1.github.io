@@ -2,10 +2,10 @@ date,opponent,home_away,play,quarter,kick,spot,result,touchback_number,distance_
 2026-09-04,McDaniel,away,13,1,Kickoff,Wells 40,Out of bounds,,,,
 2026-09-04,McDaniel,away,19,1,Kickoff,Wells 40,Touchback,1,,,
 2026-09-04,McDaniel,away,30,1,Kickoff,Wells 40,Touchback,2,,,
-2026-09-04,McDaniel,away,40,1,Extra point,McDaniel 3,Blocked,,,,
+2026-09-04,McDaniel,away,40,1,Extra point,McDaniel 3,Blocked,,,not counted as an attempt,
 2026-09-04,McDaniel,away,41,1,Kickoff,Wells 40,Touchback,3,,,
 2026-09-04,McDaniel,away,55,2,Kickoff,Wells 40,Return,,,,
-2026-09-04,McDaniel,away,69,,Extra point,McDaniel 3,Bad snap: picked it up and ran,,,not counted as a kick,https://www.youtube.com/watch?v=o8oF_YUXpkw
+2026-09-04,McDaniel,away,69,,Extra point,McDaniel 3,Ran for it,,,not counted as a kick,https://www.youtube.com/watch?v=o8oF_YUXpkw
 2026-09-04,McDaniel,away,70,2,Kickoff,Wells 40,Return,,,,
 2026-09-04,McDaniel,away,74,3,Kickoff,Wells 40,Return,,,,
 2026-09-04,McDaniel,away,86,3,Kickoff,Wells 40,Return,,,,
@@ -39,7 +39,7 @@ date,opponent,home_away,play,quarter,kick,spot,result,touchback_number,distance_
 2026-10-02,Jefferson,home,10,1,Kickoff,Wells 40,Touchback,17,60,,
 2026-10-02,Jefferson,home,16,1,Extra point,Jefferson 3,Good,,,,https://www.youtube.com/watch?v=osSCSnifDmQ
 2026-10-02,Jefferson,home,18,1,Kickoff,Wells 40,Touchback,18,,,https://www.youtube.com/watch?v=JldpGCEQkmc
-2026-10-02,Jefferson,home,21,1,Extra point,Jefferson 3,Blocked,,,,
+2026-10-02,Jefferson,home,21,1,Extra point,Jefferson 3,Blocked,,,not counted as an attempt,
 2026-10-02,Jefferson,home,22,1,Kickoff,Wells 40,Return,,,I made the tackle on the return,https://www.youtube.com/watch?v=yCj2GdCO6s8
 2026-10-02,Jefferson,home,49,2,Extra point,Jefferson 3,Good,,,,
 2026-10-02,Jefferson,home,50,2,Kickoff,Wells 40,Return,,,,
