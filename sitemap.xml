@@ -8,14 +8,6 @@
     <image:image>
       <image:loc>https://giffordeli1.github.io/eli-gifford-kicker-class-of-2028-ida-b-wells.jpg</image:loc>
     </image:image>
-    <video:video>
-      <video:thumbnail_loc>https://giffordeli1.github.io/eli-gifford-57-yard-field-goal-kohls-2026-poster.jpg</video:thumbnail_loc>
-      <video:title>Eli Gifford – 57-yard field goal, Kohl's Kicking 2026 Cali Winter Showcase</video:title>
-      <video:description>Field goal competition winner, Kohl's Kicking 2026 Cali Winter Showcase, Los Angeles, California (Dec. 5, 2026). The kick in the video: a 57-yard field goal.</video:description>
-      <video:content_loc>https://giffordeli1.github.io/eli-gifford-57-yard-field-goal-kohls-cali-winter-showcase-2026.mp4</video:content_loc>
-      <video:duration>17</video:duration>
-      <video:publication_date>2026-12-05T23:30:00-08:00</video:publication_date>
-    </video:video>
     <image:image>
       <image:loc>https://giffordeli1.github.io/eli-gifford-csk-fall-camp-fg-champion-2026.jpg</image:loc>
     </image:image>
@@ -43,5 +35,17 @@
   <url>
     <loc>https://giffordeli1.github.io/stats/</loc>
     <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://giffordeli1.github.io/57-yard-field-goal/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://giffordeli1.github.io/eli-gifford-57-yard-field-goal-kohls-2026-poster.jpg</video:thumbnail_loc>
+      <video:title>Eli Gifford – 57-yard field goal, Kohl's Kicking 2026 Cali Winter Showcase</video:title>
+      <video:description>Field goal competition winner, Kohl's Kicking 2026 Cali Winter Showcase, Los Angeles, California (Dec. 5, 2026). The kick in the video: a 57-yard field goal.</video:description>
+      <video:content_loc>https://giffordeli1.github.io/eli-gifford-57-yard-field-goal-kohls-cali-winter-showcase-2026.mp4</video:content_loc>
+      <video:duration>17</video:duration>
+      <video:publication_date>2026-12-05T23:30:00-08:00</video:publication_date>
+    </video:video>
   </url>
 </urlset>
