@@ -240,6 +240,9 @@
   .faq h3 { font-size: 1.05rem; margin: 0 0 6px; }
   .faq p { margin: 0; }
   .prose p { margin: 0 0 12px; }
+  .share { display: inline-flex; align-items: center; gap: 7px; padding: 7px 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--link); font-weight: 600; font-size: 15px; text-decoration: none; }
+  .share:hover { border-color: var(--link); }
+  .share svg { width: 18px; height: 18px; flex: none; }
   .prose p:last-child { margin-bottom: 0; }
   .links { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 10px; list-style: none; padding: 0; margin: 0; }
   .links a { display: flex; justify-content: space-between; align-items: center; padding: 12px 14px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; text-decoration: none; font-weight: 600; color: var(--ink); }
@@ -322,7 +325,7 @@
         <div class="prose" id="kohls-fg-cap">
           <p><b>The kick in the video: a 57-yard field goal.</b></p>
           <p>Field goal competition winner, Kohl's Kicking 2026 Cali Winter Showcase, Los Angeles, California (Dec. 5, 2026).</p>
-          <p><a href="/57-yard-field-goal/">Its own page: the 57-yard field goal</a></p>        </div>
+          <p><a class="share" href="/57-yard-field-goal/" data-share-title="Eli Gifford – 57-yard field goal" aria-label="Share the 57-yard field goal"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12M7.5 7.5 12 3l4.5 4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 10H6a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-9a1 1 0 0 0-1-1h-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Share</span></a></p>        </div>
       </div>
     </section>
 
@@ -516,6 +519,23 @@
       box.appendChild(f);
       a.replaceWith(box);
       f.focus();
+    });
+  });
+  // Share buttons: the system share sheet where there is one, else copy the link; without script the link opens the page.
+  document.querySelectorAll('a.share').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      var url = new URL(a.getAttribute('href'), location.href).href;
+      var label = a.querySelector('span');
+      if (navigator.share) {
+        e.preventDefault();
+        navigator.share({ title: a.dataset.shareTitle, url: url }).catch(function () {});
+      } else if (navigator.clipboard && window.isSecureContext) {
+        e.preventDefault();
+        navigator.clipboard.writeText(url).then(function () {
+          label.textContent = 'Link copied';
+          setTimeout(function () { label.textContent = 'Share'; }, 2000);
+        }, function () { location.href = url; });
+      }
     });
   });
 </script>
