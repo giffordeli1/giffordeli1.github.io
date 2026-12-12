@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Eli Gifford – 57-Yard Field Goal, Kohl's 2026</title>
-<meta name="description" content="Eli Gifford, Class of 2028 kicker, Ida B. Wells HS (Portland, OR): a 57-yard field goal, Kohl's Cali Winter Showcase, Los Angeles, Dec. 5, 2026.">
+<meta name="description" content="Eli Gifford, Class of 2028 placekicker, Ida B. Wells HS (Portland, Oregon): a 57-yard field goal to win the field goal competition, Kohl's Cali Winter Showcase, Dec. 5, 2026.">
 <link rel="canonical" href="https://giffordeli1.github.io/57-yard-field-goal/">
 <meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1">
 <meta name="author" content="Eli Gifford">
@@ -42,7 +42,7 @@
       "about": {"@id": "https://giffordeli1.github.io/#eli"},
       "inLanguage": "en-US",
       "dateCreated": "2026-12-10T21:19:35-08:00",
-      "dateModified": "2026-12-10T21:19:35-08:00"
+      "dateModified": "2026-12-12T12:00:00-08:00"
     },
     {
       "@type": "VideoObject",
@@ -87,11 +87,16 @@ h1{font-size:clamp(24px,4.5vw,34px);line-height:1.2;margin:14px 0 4px}
 .links a{display:inline-block;padding:8px 12px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--link);text-decoration:none;font-size:15px}
 footer{margin-top:28px;font-size:14px;color:var(--muted)}
 a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.share{display:inline-flex;align-items:center;gap:7px;padding:7px 14px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--link);font-weight:600;font-size:15px;text-decoration:none}
+.share:hover{border-color:var(--link)}
+.share svg{width:18px;height:18px;flex:none}
+.sharep{margin:16px 0 0}
+@media print{.share{display:none}}
 </style>
 </head>
 <body>
 <div class="wrap">
-  <div class="top"><a href="/">Eli Gifford</a> · Kicker, Class of 2028 · Ida B. Wells HS (Portland, OR)</div>
+  <div class="top"><a href="/">Eli Gifford</a> · Placekicker and kickoff specialist, Class of 2028 · Ida B. Wells High School (Portland, Oregon)</div>
   <main>
     <h1>Eli Gifford – 57-yard field goal</h1>
     <p class="sub">Kohl's Cali Winter Showcase · Los Angeles · Dec. 5, 2026</p>
@@ -105,6 +110,7 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
       <p><b>The kick in the video: a 57-yard field goal.</b></p>
       <p>Field goal competition winner, Kohl's Kicking 2026 Cali Winter Showcase, Los Angeles, California (Dec. 5, 2026).</p>
     </div>
+    <p class="sharep"><a class="share" href="/57-yard-field-goal/" data-share-title="Eli Gifford – 57-yard field goal" aria-label="Share 57-yard field goal"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12M7.5 7.5 12 3l4.5 4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 10H6a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-9a1 1 0 0 0-1-1h-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Share</span></a></p>
     <ul class="links">
       <li><a href="https://www.youtube.com/watch?v=u6lSObH477s">Watch on YouTube</a></li>
       <li><a href="/reel/">2026 highlights</a></li>
@@ -113,7 +119,26 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
       <li><a href="https://x.com/gifford_eli">Message on X: @gifford_eli</a></li>
     </ul>
   </main>
-  <footer>Updated <time datetime="2026-12-10">December 10, 2026</time></footer>
+  <footer>Updated <time datetime="2026-12-12">December 12, 2026</time></footer>
 </div>
+<script>
+  // Share buttons: the system share sheet where there is one, else copy the link; without script the link opens the page.
+  document.querySelectorAll('a.share').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      var url = new URL(a.getAttribute('href'), location.href).href;
+      var label = a.querySelector('span');
+      if (navigator.share) {
+        e.preventDefault();
+        navigator.share({ title: a.dataset.shareTitle, url: url }).catch(function () {});
+      } else if (navigator.clipboard && window.isSecureContext) {
+        e.preventDefault();
+        navigator.clipboard.writeText(url).then(function () {
+          label.textContent = 'Link copied';
+          setTimeout(function () { label.textContent = 'Share'; }, 2000);
+        }, function () { location.href = url; });
+      }
+    });
+  });
+</script>
 </body>
 </html>
