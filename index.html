@@ -177,6 +177,9 @@
   .video:hover .play span { transform: scale(1.05); }
   .vcap { margin: 10px 2px 0; font-size: .9rem; color: rgba(255,255,255,.78); }
   .vcap a { color: #fff; }
+  .vrow .vcap { font-size: 1.05rem; font-weight: 700; }
+  .vrow .vcap a { text-decoration: none; }
+  .vrow .vcap a:hover { text-decoration: underline; }
 
   .content section { padding: 40px 0 6px; }
   .over { font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; color: var(--gold-ink); font-weight: 700; margin: 0 0 4px; }
@@ -218,7 +221,7 @@
   .film .share { position: absolute; right: 12px; bottom: 12px; padding: 5px 12px; font-size: 14px; }
   @supports (top: 1cqw) { .film .share { bottom: auto; top: calc((100cqw - 2px) * 9 / 16 + 17px); } }
   .film-intro { margin: -4px 0 14px; color: var(--muted); }
-  .vrow { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 10px 2px 0; }
+  .vrow { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 12px 2px 0; }
   .vrow .vcap, .vrow .vshare { margin: 0; }
   .vshare, .srow > p { flex: none; }
   .srow { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
@@ -320,7 +323,7 @@
           <span class="play" aria-hidden="true"><span><svg viewBox="0 0 24 24" fill="#1b1400"><path d="M8 5v14l11-7z"/></svg></span></span>
         </a>
         <div class="vrow">
-          <p class="vcap"><a href="https://www.youtube.com/watch?v=M8sH_aV6Lxw">2026 highlights</a> | 1:31 | Ida B. Wells 2026 PIL champions | Undefeated to the 6A quarterfinals</p>
+          <p class="vcap"><a href="https://www.youtube.com/watch?v=M8sH_aV6Lxw">2026 highlights</a></p>
           <p class="vshare"><a class="share" href="/reel/" data-share-title="Eli Gifford – 2026 highlights" aria-label="Share 2026 highlights"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12M7.5 7.5 12 3l4.5 4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 10H6a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-9a1 1 0 0 0-1-1h-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Share</span></a></p>
         </div>
       </div>
