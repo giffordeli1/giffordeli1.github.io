@@ -82,7 +82,11 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .share{display:inline-flex;align-items:center;gap:7px;padding:7px 14px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--link);font-weight:600;font-size:15px;text-decoration:none}
 .share:hover{border-color:var(--link)}
 .share svg{width:18px;height:18px;flex:none}
-.sharep{margin:16px 0 0}
+.sharep{margin:0;flex:none}
+.head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:14px 0 16px}
+.head>div{flex:1;min-width:0}
+.head h1{margin:0 0 4px}
+.head .sub{margin:0}
 @media print{.share{display:none}}
 </style>
 </head>
@@ -90,13 +94,17 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 <div class="wrap">
   <div class="top"><a href="/">Eli Gifford</a> · Placekicker and kickoff specialist, Class of 2028 · Ida B. Wells High School (Portland, Oregon)</div>
   <main>
-    <h1>Eli Gifford (2028) – Highlights</h1>
-    <p class="sub">2026 season · 1:31</p>
+    <div class="head">
+      <div>
+      <h1>Eli Gifford (2028) – Highlights</h1>
+      <p class="sub">2026 season · 1:31</p>
+      </div>
+    <p class="sharep"><a class="share" href="/reel/" data-share-title="Eli Gifford – 2026 highlights" aria-label="Share 2026 highlights"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12M7.5 7.5 12 3l4.5 4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 10H6a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-9a1 1 0 0 0-1-1h-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Share</span></a></p>
+    </div>
     <div class="frame">
       <iframe src="https://www.youtube-nocookie.com/embed/M8sH_aV6Lxw?rel=0" title="Eli Gifford (K) 2026 Highlights, Ida B. Wells HS (Portland, OR)" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
     </div>
     <p class="card">Ida B. Wells, 2026: PIL champions, undefeated to the 6A quarterfinals.</p>
-    <p class="sharep"><a class="share" href="/reel/" data-share-title="Eli Gifford – 2026 highlights" aria-label="Share 2026 highlights"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12M7.5 7.5 12 3l4.5 4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 10H6a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-9a1 1 0 0 0-1-1h-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Share</span></a></p>
     <ul class="links">
       <li><a href="https://www.youtube.com/watch?v=M8sH_aV6Lxw">Watch on YouTube</a></li>
       <li><a href="/57-yard-field-goal/">57-yard field goal</a></li>
@@ -119,7 +127,7 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
       } else if (navigator.clipboard && window.isSecureContext) {
         e.preventDefault();
         navigator.clipboard.writeText(url).then(function () {
-          label.textContent = 'Link copied';
+          label.textContent = 'Copied';
           setTimeout(function () { label.textContent = 'Share'; }, 2000);
         }, function () { location.href = url; });
       }
