@@ -43,4 +43,64 @@
       <video:publication_date>2026-12-05T23:30:00-08:00</video:publication_date>
     </video:video>
   </url>
+  <url>
+    <loc>https://giffordeli1.github.io/film/nelson/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/J88NMAb7bfY/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Every kickoff at Nelson, 6A quarterfinal: 4 touchbacks | Eli Gifford, Pacific Northwest kicker 2028</video:title>
+      <video:description>Every kickoff I took at Nelson in the 6A state quarterfinal on November 13, in order: 4 touchbacks on 6 kickoffs. The two that weren&#x27;t touchbacks were out-of-bounds kickoffs the coaches called. They were the last 4 of my school-record 40 touchbacks, in the last game of my junior season.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/J88NMAb7bfY</video:player_loc>
+      <video:duration>50</video:duration>
+      <video:publication_date>2026-12-14</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://giffordeli1.github.io/film/roosevelt/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/mpsaw7FxvdQ/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>6 touchbacks and a PAT vs Roosevelt, Sept 11 home opener | Ida B. Wells kicker Eli Gifford, 2028</video:title>
+      <video:description>My kicks against Roosevelt in the home opener on September 11, in order: 7 kickoffs with 6 touchbacks and 1 of 1 extra points. One more kickoff, which went out of bounds, isn&#x27;t in this video.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/mpsaw7FxvdQ</video:player_loc>
+      <video:duration>64</video:duration>
+      <video:publication_date>2026-12-14</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://giffordeli1.github.io/film/coverage-tackle/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/yCj2GdCO6s8/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Kickoff coverage tackle vs Jefferson, Oct 2 | Eli Gifford K 2028</video:title>
+      <video:description>On kickoff coverage against Jefferson on October 2, I made the tackle on the return, at the Jefferson 12. Sideline view, then end zone.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/yCj2GdCO6s8</video:player_loc>
+      <video:duration>24</video:duration>
+      <video:publication_date>2026-11-20</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://giffordeli1.github.io/film/high-snap-run/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/o8oF_YUXpkw/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>High snap, ran it for almost a 2-point conversion at McDaniel | Eli Gifford K 2028 Oregon</video:title>
+      <video:description>The snap on an extra point at McDaniel sailed high, so I picked it up and ran it for almost a 2-point conversion, in the opener of my junior season.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/o8oF_YUXpkw</video:player_loc>
+      <video:duration>10</video:duration>
+      <video:publication_date>2026-11-15</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://giffordeli1.github.io/film/onside-kick/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/JUkI8oi3Hp4/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Onside kickoff vs Grant, sophomore season | Eli Gifford K 2028</video:title>
+      <video:description>The opening kickoff of the game against Grant on October 9, 2025: an onside kick, recovered by Wells. I wore #31 as a sophomore.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/JUkI8oi3Hp4</video:player_loc>
+      <video:duration>11</video:duration>
+      <video:publication_date>2026-11-15</video:publication_date>
+    </video:video>
+  </url>
 </urlset>
