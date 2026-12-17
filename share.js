@@ -1,6 +1,7 @@
 /* Share buttons (the family, 2026-12-17).
    Phones and tablets: the phone's own share sheet.
-   PC/Mac (a mouse and hover): a small menu -- Copy link, Email, Post on X -- because a desktop share sheet often shows nothing useful.
+   PC/Mac (a mouse and hover): a small menu -- Copy link, Post on X -- because a desktop share sheet often shows nothing
+   useful. No email item (the family, 2026-12-17: a mailto: link does nothing on a PC without a mail app).
    Without script, the button is a plain link to the page. */
 (function () {
   var desktop = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
@@ -59,8 +60,6 @@
     var copy = item('Copy link', url, false);
     copy.addEventListener('click', function (e) { e.preventDefault(); copyLink(a, url); });
     menu.appendChild(copy);
-    menu.appendChild(item('Email', 'mailto:?subject=' + encodeURIComponent(title) +
-      '&body=' + encodeURIComponent(title + '\n' + url), false));
     menu.appendChild(item('Post on X', 'https://x.com/intent/post?text=' + encodeURIComponent(title) +
       '&url=' + encodeURIComponent(url), true));
     document.body.appendChild(menu);
