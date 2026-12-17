@@ -230,7 +230,14 @@
   .film .share { align-self: center; margin: auto 12px 8px; padding: 3px 10px; gap: 5px; font-size: 13px; }
   .film .share svg { width: 15px; height: 15px; }
   .film-intro { margin: -4px 0 14px; color: var(--muted); }
-  .vrow { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; margin: 12px 2px 0; }
+  .vrow { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 10px 14px; margin: 12px 2px 0; text-align: center; } .vrow .vcap { min-width: 0; }
+  .vrow .vbtns { display: flex; align-items: center; gap: 10px; }
+  @media (max-width: 640px) { .vrow .vcap { flex-basis: 100%; } }
+  .vrow .vlinks { display: flex; gap: 10px; margin: 0; }
+  .vrow .vlinks .btn { padding: 5px 12px; gap: 6px; font-size: 14px; font-weight: 600; border-radius: 999px; }
+  .vrow .share { padding: 5px 12px; gap: 6px; font-size: 14px; }
+  .vrow .share { background: transparent; color: #fff; border-color: rgba(255,255,255,.35); } .vrow .share:hover { background: rgba(255,255,255,.08); border-color: rgba(255,255,255,.35); }
+  .vrow .share svg { width: 16px; height: 16px; }
   .vrow .vcap, .vrow .vshare { margin: 0; }
   .vshare, .srow > p { flex: none; }
   .srow { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
@@ -292,7 +299,7 @@
   @media print {
     @page { margin: 14mm; }
     body { background: #fff; color: #000; font-size: 11pt; }
-    .skip, .cta, .play, .film img, .vcap, .share, .contact .btn, .video, .clip video { display: none !important; }
+    .skip, .cta, .vlinks, .play, .film img, .vcap, .share, .contact .btn, .video, .clip video { display: none !important; }
     .hero { background: none; color: #000; }
     .hero .wrap { grid-template-columns: 1fr; padding: 0; }
     .hero .sub, .eyebrow, .over { color: #000; }
@@ -330,10 +337,6 @@
           <li><b>Field goal co-champion</b> | CSK fall camp 2026 | 60yd</li>
           <li><b>K MVP</b> | 2026 Northwest Showcase</li>
         </ul>
-        <div class="cta">
-          <a class="btn btn-ghost" href="https://x.com/gifford_eli">X @gifford_eli</a>
-          <a class="btn btn-ghost" href="https://www.hudl.com/profile/27627693/eli-gifford">Hudl</a>
-        </div>
       </div>
       <div id="highlights">
         <a class="video" href="https://www.youtube.com/watch?v=M8sH_aV6Lxw" data-yt="M8sH_aV6Lxw" aria-label="Play 2026 Junior Season Highlights (1:32)">
@@ -342,7 +345,7 @@
         </a>
         <div class="vrow">
           <p class="vcap"><a href="https://www.youtube.com/watch?v=M8sH_aV6Lxw">2026 Junior Season Highlights</a></p>
-          <p class="vshare"><a class="share" href="/reel/" data-share-title="Eli Gifford – 2026 Junior Season Highlights" aria-label="Share 2026 Junior Season Highlights"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12M7.5 7.5 12 3l4.5 4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 10H6a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-9a1 1 0 0 0-1-1h-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Share</span></a></p>
+          <div class="vbtns"><p class="vshare"><a class="share" href="/reel/" data-share-title="Eli Gifford – 2026 Junior Season Highlights" aria-label="Share 2026 Junior Season Highlights"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12M7.5 7.5 12 3l4.5 4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 10H6a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-9a1 1 0 0 0-1-1h-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Share</span></a></p><p class="vlinks"><a class="btn btn-ghost" href="https://x.com/gifford_eli">X @gifford_eli</a> <a class="btn btn-ghost" href="https://www.hudl.com/profile/27627693/eli-gifford">Hudl</a></p></div>
         </div>
       </div>
     </div>
