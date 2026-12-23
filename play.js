@@ -49,7 +49,7 @@
     });
     var i = document.createElement('img');
     i.alt = '';
-    i.src = 'https://i.ytimg.com/vi/' + id + '/maxresdefault.jpg';
+    i.src = f.dataset.poster || 'https://i.ytimg.com/vi/' + id + '/maxresdefault.jpg';
     i.onerror = function () { i.onerror = null; i.src = 'https://i.ytimg.com/vi/' + id + '/hqdefault.jpg'; };
     b.insertBefore(i, b.firstChild);
     f.parentNode.appendChild(b);

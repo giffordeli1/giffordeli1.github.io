@@ -223,26 +223,20 @@
   @media (min-width: 641px) { .film { grid-template-columns: repeat(2, 1fr); } }
   @media (min-width: 901px) { .film { grid-template-columns: repeat(3, 1fr); } }
   .film li { display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; box-shadow: var(--shadow); }
-  .film a:not(.share) { display: block; text-decoration: none; color: inherit; }
+  .film a { display: block; text-decoration: none; color: inherit; }
   .film li:hover { border-color: var(--link); }
   .film img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; display: block; background: #0b0f0d; }
   .film .t { padding: 10px 12px 4px; font-size: .93rem; line-height: 1.4; }
   .film .t b { display: block; font-size: .98rem; }
   .film .t span { color: var(--muted); }
-  /* Share sits to the right of the clip's name and date, level with them */
-  .film .share { align-self: center; margin: auto 12px 8px; padding: 3px 10px; gap: 5px; font-size: 13px; }
-  .film .share svg { width: 15px; height: 15px; }
   .film-intro { margin: -4px 0 14px; color: var(--muted); }
   .vrow { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 10px 14px; margin: 12px 2px 0; text-align: center; } .vrow .vcap { min-width: 0; }
   .vrow .vbtns { display: flex; align-items: center; gap: 10px; }
   @media (max-width: 640px) { .vrow .vcap { flex-basis: 100%; } }
   .vrow .vlinks { display: flex; gap: 10px; margin: 0; }
   .vrow .vlinks .btn { padding: 5px 12px; gap: 6px; font-size: 14px; font-weight: 600; border-radius: 999px; }
-  .vrow .share { padding: 5px 12px; gap: 6px; font-size: 14px; }
-  .vrow .share { background: transparent; color: #fff; border-color: rgba(255,255,255,.35); } .vrow .share:hover { background: rgba(255,255,255,.08); border-color: rgba(255,255,255,.35); }
-  .vrow .share svg { width: 16px; height: 16px; }
-  .vrow .vcap, .vrow .vshare { margin: 0; }
-  .vshare, .srow > p { flex: none; }
+  .vrow .vcap { margin: 0; }
+  .srow > p { flex: none; }
   .srow { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
   .srow > div { flex: 1; min-width: 0; }
   .prose .srow > p { margin: 0; }
@@ -260,9 +254,6 @@
   .faq h3 { font-size: 1.05rem; margin: 0 0 6px; }
   .faq p { margin: 0; }
   .prose p { margin: 0 0 12px; }
-  .share { display: inline-flex; align-items: center; gap: 7px; padding: 7px 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--link); font-weight: 600; font-size: 15px; text-decoration: none; }
-  .share:hover { border-color: var(--link); }
-  .share svg { width: 18px; height: 18px; flex: none; }
   .prose p:last-child { margin-bottom: 0; }
   .links { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 10px; list-style: none; padding: 0; margin: 0; }
   .links a { display: flex; justify-content: space-between; align-items: center; padding: 12px 14px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; text-decoration: none; font-weight: 600; color: var(--ink); }
@@ -316,7 +307,7 @@
   @media print {
     @page { margin: 14mm; }
     body { background: #fff; color: #000; font-size: 11pt; }
-    .skip, .cta, .vlinks, .play, .film img, .vcap, .share, .contact .btn, .video, .clip video { display: none !important; }
+    .skip, .cta, .vlinks, .play, .film img, .vcap, .contact .btn, .video, .clip video { display: none !important; }
     .hero { background: none; color: #000; }
     .hero .wrap { grid-template-columns: 1fr; padding: 0; }
     .hero .sub, .eyebrow, .over { color: #000; }
@@ -328,6 +319,54 @@
     a { color: #000; text-decoration: none; }
     .links a::after { content: " " attr(href); font-size: 8pt; color: #333; }
   }
+
+  .film { grid-template-columns: 1fr; } @media (min-width: 641px) { .film { grid-template-columns: repeat(2, 1fr); gap: 18px; } }
+  .film .pic { position: relative; display: block; } .film .pic .pl { position: absolute; inset: 0; margin: auto; width: 64px; height: 64px; border-radius: 50%; background: rgba(18,18,18,.62); display: grid; place-items: center; }
+  .film .pl svg { width: 26px; height: 26px; margin-left: 3px; display: block; } .film a:hover .pl { background: rgba(18,18,18,.78); }
+  .film .row { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 14px 14px; } .film .row > a:first-child { flex: 1; min-width: 0; }
+  .film .t { padding: 0; line-height: 1.3; } .film .t b { font-size: 1.22rem; font-weight: 800; letter-spacing: -.01em; } .film .t span { display: block; margin-top: 3px; font-size: .95rem; }
+  .film li.on { grid-column: 1 / -1; scroll-margin: 12px; } .film li.on .pic { display: none; }
+  .film .player { background: #000; } .film .player > * { display: block; width: 100%; aspect-ratio: 16 / 9; max-height: calc(100vh - 120px); border: 0; }
+
+  /* TABLETS AND COMPUTERS, below the film (Eric, 12-23 13:50: "how to make these sections show much better on tablet and pc/laptop"): no holes beside a short card, results as lined-up rows,
+     the two texts side by side, link boxes in full rows. Phones: nothing here applies. */
+  .ev-a { display: block; }
+  @media (min-width: 641px) {
+    .grid2 { align-items: stretch; }
+    .grid2.camps { grid-template-columns: 1fr; gap: 16px; }
+    .camps .card { padding: 20px 24px 22px; } .camps .ev-t { font-size: 1.04rem; }
+    .camps .next { grid-template-columns: 1fr 1fr; gap: 12px 24px; }
+    .camps .done { gap: 0; } .camps .done li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 24px; align-items: center; border-left: 0; padding: 0; position: relative; }
+    .camps .done li + li { border-top: 1px solid var(--line); } .camps .done li > .ev-a { border-left: 3px solid var(--gold); padding-left: 12px; margin: 12px 0; } .camps .done .ev-x { margin: 0; }
+    .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 0 48px; } .pair section:nth-child(2) { padding-top: calc(40px + .8rem * 1.6 + 4px); } .pair .plain { max-width: none; }
+    .links { grid-template-columns: 1fr 1fr; } .links li { display: flex; } .links a { width: 100%; }
+  }
+  @media (min-width: 641px) and (max-width: 900px) { .pair { gap: 0 32px; } .camps .done .win { display: table; margin: 0 0 4px; } }
+  @media (min-width: 1000px) { [aria-labelledby=profiles] .links { grid-template-columns: repeat(5, minmax(0, 1fr)); } [aria-labelledby=community] .links { grid-template-columns: repeat(4, minmax(0, 1fr)); } .links a { font-size: .95rem; line-height: 1.35; } }
+
+  @media (max-width: 640px) { .links { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 7px; } .links li { display: flex; } .links a { width: 100%; gap: 6px; padding: 9px 10px; font-size: clamp(11.5px, 2.9vw, 13.5px); line-height: 1.3; } }
+  .sub span { white-space: nowrap; } .chips li { white-space: nowrap; }
+  @media (max-width: 640px) { .sub .bar { display: none; } .sub span { display: block; } .chips li { font-size: clamp(10.5px, 3.25vw, 15px); padding: 10px 13px; } }
+  .plain { max-width: 68ch; } .plain p { margin: 0 0 14px; }
+
+  /* PHONES: exactly as on his iPhone at 13:05 ("Looks perfect to me"; 13:20 "I don't want the mobile view changed at all from my last screenshot"). Don't touch. */
+  @media (max-width: 600px) { .id { gap: 0; } .headshot { --s: clamp(84px, calc(100vw - 293px), 104px); --d: 8px; width: var(--s); height: var(--s); margin: calc((86px - var(--s)) / 2 + var(--d)) 0 calc((86px - var(--s)) / 2 - var(--d)) auto; } }
+  @media (min-width: 425px) and (max-width: 600px) { .headshot { --s: 123px; --d: 5px; margin-right: 12.5px; } }
+  /* TABLETS AND COMPUTERS: his phone's header as one drawing, scaled (13:35: "I like the way it looks in my phone screenshot just with how it fills the space and the image is big enough but not too big").
+     --u is one phone pixel: every size and distance below is the 440 px phone's own number times --u. Beside the video the boxes stand as on the phone too, as wide as the header. */
+  @media (min-width: 601px) { .hero { --u: 1.2px; } .sub span { display: block; } .sub .bar { display: none; }
+    .id { position: relative; gap: 0; min-height: calc(86 * var(--u)); margin: 0 0 calc(14 * var(--u)); } .eyebrow { font-size: calc(13.12 * var(--u)); margin: 0 0 calc(10 * var(--u)); }
+    .hero h1 { font-size: calc(41.6 * var(--u)); white-space: nowrap; } .hero .sub { font-size: calc(16 * var(--u)); line-height: 1.5; margin-bottom: calc(16 * var(--u)); }
+    .headshot { position: absolute; left: calc(272.5 * var(--u)); top: calc(-13.5 * var(--u)); width: calc(123 * var(--u)); height: calc(123 * var(--u)); margin: 0; } }
+  /* tablets upright: the eight boxes in two even columns as wide as the video below (13:40: "align the boxes rather than leave them staggered"); narrower: one column, as on the phone */
+  @media (min-width: 601px) and (max-width: 900px) { .headshot { width: 134px; height: 134px; left: 340px; top: -3px; } .chips { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 8px; } .chips li { border-radius: 12px; padding: 10px 11px; font-size: clamp(12px, 1.68vw, 14.7px); line-height: 1.35; } }      /* Apple's font is 11% wider than this PC's: still inside the box */
+  @media (min-width: 601px) and (max-width: 700px) { .chips { grid-template-columns: 1fr auto; width: calc(408 * var(--u)); } .chips li { grid-column: 1 / -1; font-size: 14.5px; } .chips li:first-child { grid-column: 1; } .chips li.size { grid-column: 2; } }
+  @media (min-width: 901px) { .hero { --u: clamp(.85px, calc((100vw - 68px) / 970), 1.15px); }
+    .chips { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; width: calc(408 * var(--u)); } .chips li { grid-column: 1 / -1; border-radius: 12px; padding: 9px 14px; font-size: calc(12.9 * var(--u)); line-height: 1.35; }
+    .chips li:first-child { grid-column: 1; } .chips li.size { grid-column: 2; } }
+  @media print { .headshot { position: static; width: 72px; height: 72px; margin: 0; } }
+  /* phones: smaller titles, fewer broken lines (Eric, 12-23: "On phone it seems the font size could be smaller for less word wrap", "For the titles specifically I mean") */
+  @media (max-width: 640px) { main h2 { font-size: 1.12rem; line-height: 1.25; margin: 2px 0 12px; text-wrap: pretty; } .film .t b { font-size: .95rem; letter-spacing: -.015em; } .ev-t { font-size: .97rem; line-height: 1.3; } .prose h3 { font-size: 1rem; } }
 </style>
 </head>
 <body>
@@ -344,16 +383,16 @@
           </div>
           <img class="headshot" src="/eli-gifford-kicker-class-of-2028-headshot.jpg" width="400" height="400" alt="Class of 2028 kicker, Ida B. Wells High School, Portland, Oregon">
         </div>
-        <p class="sub">Ida B. Wells High School | Portland OR | 6A Portland Interscholastic League | Placekicker: field goals, extra points (PATs) and kickoffs | 3.76 GPA | NCAA ID 2502518892</p>
+        <p class="sub"><span>Ida B. Wells High School | 3.76 GPA</span> <span class="bar">|</span> <span>Portland OR | NCAA ID 2502518892</span></p>
         <ul class="chips" aria-label="Key facts">
           <li><b>4.5<span class="sg" aria-hidden="true">★</span><span class="vh"> stars</span> Kicker</b> | Class of 2028</li>
           <li class="size"><b>6'1"</b> | 190 lb</li>
           <li><b>40 touchbacks in 2026</b> | Wells single-season record</li>
           <li><b>Special Teams Player of the Year</b> | Wells 2026</li>
-          <li><b>Field goal competition winner</b> | CSK Seattle Dec 2026 | 45yd field goal in the wind and snow</li>
-          <li><b>Field goal competition winner</b> | Kohl's Cali Winter Showcase <span class="nb">Dec 2026 | <a href="/57-yard-field-goal/">57yd</a></span></li>
-          <li><b>Field goal co-champion</b> | CSK LA fall camp <span class="nb">Oct 2026 | 60yd</span></li>
-          <li><b>K MVP</b> | Northwest Showcase Jun 2026</li>
+          <li><b>Field goal winner</b> | CSK Seattle | <a href="/film/csk-seattle-45yd-field-goal/">45yd in the snow</a></li>
+          <li><b>Field goal winner</b> | Kohl's Winter Showcase | <span class="nb"><a href="/57-yard-field-goal/">57yd</a></span></li>
+          <li><b>Field goal co-champion</b> | CSK LA fall camp | <a href="https://x.com/gifford_eli/status/2112338075049459743">60yd</a></li>
+          <li><b>K MVP</b> | <a href="https://www.on3.com/rivals/news/mvps-from-the-2026-northwest-showcase-at-western-oregon-university/">Northwest Showcase Jun 2026</a></li>
         </ul>
       </div>
       <div id="highlights">
@@ -363,7 +402,7 @@
         </a>
         <div class="vrow">
           <p class="vcap"><a href="https://www.youtube.com/watch?v=M8sH_aV6Lxw">2026 Junior Season Highlights</a></p>
-          <div class="vbtns"><p class="vshare"><a class="share" href="/reel/" data-share-title="Eli Gifford – 2026 Junior Season Highlights" aria-label="Share 2026 Junior Season Highlights"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12M7.5 7.5 12 3l4.5 4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 10H6a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-9a1 1 0 0 0-1-1h-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Share</span></a></p><p class="vlinks"><a class="btn btn-ghost" href="https://x.com/gifford_eli">X @gifford_eli</a> <a class="btn btn-ghost" href="https://www.hudl.com/profile/27627693/eli-gifford">Hudl</a></p></div>
+          <div class="vbtns"><p class="vlinks"><a class="btn btn-ghost" href="https://x.com/gifford_eli">X @gifford_eli</a> <a class="btn btn-ghost" href="https://www.hudl.com/profile/27627693/eli-gifford">Hudl</a></p></div>
         </div>
       </div>
     </div>
@@ -373,16 +412,16 @@
     <div class="camps4">
     <section aria-labelledby="csk-seattle-fg">
       <p class="over">Camp photo | Dec 20 2026</p>
-      <h2 id="csk-seattle-fg">Field goal competition winner | 2026 Chris Sailer Kicking Seattle Ranking Day</h2>
+      <h2 id="csk-seattle-fg">Won the field goal contest in Seattle</h2>
       <figure class="card champ media-card">
         <img src="/eli-gifford-csk-seattle-fg-competition-winner-2026.jpg" width="1078" height="1350" loading="lazy" decoding="async" alt="My 45yd field goal in the wind and snow at the Chris Sailer Kicking Seattle Ranking Day, Dec 20 2026">
-        <figcaption>Field goal competition winner at the Chris Sailer Kicking Seattle Ranking Day with a 45yd field goal in the wind and snow. Class of 2028.</figcaption>
+        <figcaption>45 yards in the wind and snow at the Chris Sailer Kicking Seattle Ranking Day.</figcaption>
       </figure>
     </section>
 
     <section aria-labelledby="kohls-fg">
       <p class="over">Camp film | Dec 5 2026</p>
-      <h2 id="kohls-fg">Field goal competition winner | 2026 Kohl's Cali Winter Showcase</h2>
+      <h2 id="kohls-fg">Won the Kohl's field goal contest</h2>
       <div class="clip card">
         <video controls muted playsinline preload="none" width="1076" height="1348" style="aspect-ratio: 1076 / 1348" poster="/eli-gifford-field-goal-champion-kohls-2026-poster.jpg" aria-describedby="kohls-fg-cap">
           <source src="/eli-gifford-field-goal-champion-kohls-cali-winter-showcase-2026.mp4" type="video/mp4">
@@ -391,10 +430,8 @@
         <div class="prose" id="kohls-fg-cap">
           <div class="srow">
             <div>
-            <p><b>Competition winning 57-yard field goal.</b></p>
-            <p>My 57-yard field goal won the camp-wide field goal competition at the Kohl's Kicking Cali Winter Showcase in Los Angeles on Dec 5 2026, my first Kohl's ranking event. I'm a Class of 2028 kicker from Portland, Oregon.</p>
+            <p>57 yards at my first Kohl's ranking event, the Cali Winter Showcase in Los Angeles.</p>
             </div>
-            <p><a class="share" href="/57-yard-field-goal/" data-share-title="Eli Gifford – 57-yard field goal" aria-label="Share the 57-yard field goal"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12M7.5 7.5 12 3l4.5 4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 10H6a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-9a1 1 0 0 0-1-1h-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Share</span></a></p>
           </div>
         </div>
       </div>
@@ -402,19 +439,19 @@
 
     <section aria-labelledby="kohls-champions">
       <p class="over">Camp photo | Dec 5 2026</p>
-      <h2 id="kohls-champions">Field goal champion | 2026 Kohl's Cali Winter Showcase</h2>
+      <h2 id="kohls-champions">With Jamie Kohl in Los Angeles</h2>
       <figure class="card champ media-card">
         <img src="/eli-gifford-with-jamie-kohl-kohls-cali-winter-showcase-2026.jpg" width="1078" height="1350" loading="lazy" decoding="async" alt="With Jamie Kohl at the Kohl's Kicking 2026 Cali Winter Showcase in Los Angeles, on Kohl's field goal champion card">
-        <figcaption>Kohl's field goal champion at the Cali Winter Showcase, won with a 57-yard field goal. Invited to the Kohl's National Underclassman Challenge, Jan 2-3 2027. Oregon kicker, Class of 2028.</figcaption>
+        <figcaption>Field goal champion at the Cali Winter Showcase, and invited to the Kohl's National Underclassman Challenge, Jan 2–3 2027.</figcaption>
       </figure>
     </section>
 
     <section aria-labelledby="csk-champions">
       <p class="over">Camp photo | Oct 18 2026</p>
-      <h2 id="csk-champions">Chris Sailer Kicking Southern California Fall Camp champions</h2>
+      <h2 id="csk-champions">Field goal contest co-winner in LA</h2>
       <figure class="card champ media-card">
         <a href="https://x.com/gifford_eli/status/2112338075049459743"><img src="/eli-gifford-csk-fall-camp-champions-results-2026.jpg" width="720" height="1226" loading="lazy" decoding="async" alt="Chris Sailer Kicking's post: me in a pink Chris Sailer Kicking shirt, with Peter Batsaras in black and Gabriel Goroyan in gold, above the words: Congratulations to the 2026 Chris Sailer Kicking Southern CA Fall Camp Competition Champions. FG: Eli Gifford. FG and KO: Peter Batsaras. Punt: Gabriel Goroyan."></a>
-        <figcaption>Field goal co-champion at the Chris Sailer Kicking Southern California Fall Camp in Los Angeles on Oct 18 2026, with a 60-yard field goal. Camp champions: Eli Gifford and Peter Batsaras (field goal), Peter Batsaras (kickoff), Gabriel Goroyan (punt).</figcaption>
+        <figcaption>60 yards at the Chris Sailer Kicking Southern California Fall Camp. Co-champion with Peter Batsaras.</figcaption>
       </figure>
     </section>
 
@@ -422,16 +459,14 @@
 
     <section aria-labelledby="film">
       <h2 id="film">Game film</h2>
-      <p class="film-intro">Kickoffs and touchbacks from two 2026 games, extra points (PATs) and special teams plays, plus an onside kick from the 2025 season.</p>
+      <p class="film-intro">Best plays from the 2026 season, game by game.</p>
       <ul class="film">
-
-        <li><a href="https://www.youtube.com/watch?v=M8sH_aV6Lxw"><img loading="lazy" decoding="async" width="320" height="180" src="https://i.ytimg.com/vi/M8sH_aV6Lxw/mqdefault.jpg" srcset="https://i.ytimg.com/vi/M8sH_aV6Lxw/mqdefault.jpg 320w, https://i.ytimg.com/vi/M8sH_aV6Lxw/hqdefault.jpg 480w, https://i.ytimg.com/vi/M8sH_aV6Lxw/sddefault.jpg 640w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 420px" alt="Video: 2026 junior season highlights: school-record 40 touchbacks"><div class="t"><b>2026 junior season highlights: school-record 40 touchbacks</b></div></a><a class="share" href="/reel/" data-share-title="Eli Gifford – 2026 junior season highlights: school-record 40 touchbacks" aria-label="Share 2026 junior season highlights: school-record 40 touchbacks"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12M7.5 7.5 12 3l4.5 4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 10H6a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-9a1 1 0 0 0-1-1h-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Share</span></a></li>
-        <li><a href="/film/nelson/"><img loading="lazy" decoding="async" width="320" height="180" src="https://i.ytimg.com/vi/J88NMAb7bfY/mqdefault.jpg" srcset="https://i.ytimg.com/vi/J88NMAb7bfY/mqdefault.jpg 320w, https://i.ytimg.com/vi/J88NMAb7bfY/hqdefault.jpg 480w, https://i.ytimg.com/vi/J88NMAb7bfY/sddefault.jpg 640w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 420px" alt="Video: Every kickoff at Nelson, 6A state quarterfinal: 4 touchbacks"><div class="t"><b>Every kickoff at Nelson, 6A state quarterfinal: 4 touchbacks</b></div></a><a class="share" href="/film/nelson/" data-share-title="Eli Gifford – Every kickoff at Nelson, 6A state quarterfinal: 4 touchbacks" aria-label="Share Every kickoff at Nelson, 6A state quarterfinal: 4 touchbacks"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12M7.5 7.5 12 3l4.5 4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 10H6a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-9a1 1 0 0 0-1-1h-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Share</span></a></li>
-        <li><a href="/film/coverage-tackle/"><img loading="lazy" decoding="async" width="320" height="180" src="https://i.ytimg.com/vi/yCj2GdCO6s8/mqdefault.jpg" srcset="https://i.ytimg.com/vi/yCj2GdCO6s8/mqdefault.jpg 320w, https://i.ytimg.com/vi/yCj2GdCO6s8/hqdefault.jpg 480w, https://i.ytimg.com/vi/yCj2GdCO6s8/sddefault.jpg 640w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 420px" alt="Video: Kickoff coverage: I made the tackle on the return vs Jefferson"><div class="t"><b>Kickoff coverage: I made the tackle on the return vs Jefferson</b></div></a><a class="share" href="/film/coverage-tackle/" data-share-title="Eli Gifford – Kickoff coverage: I made the tackle on the return vs Jefferson" aria-label="Share Kickoff coverage: I made the tackle on the return vs Jefferson"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12M7.5 7.5 12 3l4.5 4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 10H6a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-9a1 1 0 0 0-1-1h-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Share</span></a></li>
-        <li><a href="/film/roosevelt/"><img loading="lazy" decoding="async" width="320" height="180" src="https://i.ytimg.com/vi/mpsaw7FxvdQ/mqdefault.jpg" srcset="https://i.ytimg.com/vi/mpsaw7FxvdQ/mqdefault.jpg 320w, https://i.ytimg.com/vi/mpsaw7FxvdQ/hqdefault.jpg 480w, https://i.ytimg.com/vi/mpsaw7FxvdQ/sddefault.jpg 640w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 420px" alt="Video: 6 touchbacks and an extra point in the home opener vs Roosevelt"><div class="t"><b>6 touchbacks and an extra point in the home opener vs Roosevelt</b></div></a><a class="share" href="/film/roosevelt/" data-share-title="Eli Gifford – 6 touchbacks and an extra point in the home opener vs Roosevelt" aria-label="Share 6 touchbacks and an extra point in the home opener vs Roosevelt"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12M7.5 7.5 12 3l4.5 4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 10H6a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-9a1 1 0 0 0-1-1h-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Share</span></a></li>
-        <li><a href="/film/high-snap-run/"><img loading="lazy" decoding="async" width="320" height="180" src="https://i.ytimg.com/vi/o8oF_YUXpkw/mqdefault.jpg" srcset="https://i.ytimg.com/vi/o8oF_YUXpkw/mqdefault.jpg 320w, https://i.ytimg.com/vi/o8oF_YUXpkw/hqdefault.jpg 480w, https://i.ytimg.com/vi/o8oF_YUXpkw/sddefault.jpg 640w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 420px" alt="Video: High snap on the extra point, I ran it for almost a 2-point conversion at McDaniel"><div class="t"><b>High snap on the extra point, I ran it for almost a 2-point conversion at McDaniel</b></div></a><a class="share" href="/film/high-snap-run/" data-share-title="Eli Gifford – High snap on the extra point, I ran it for almost a 2-point conversion at McDaniel" aria-label="Share High snap on the extra point, I ran it for almost a 2-point conversion at McDaniel"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12M7.5 7.5 12 3l4.5 4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 10H6a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-9a1 1 0 0 0-1-1h-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Share</span></a></li>
-        <li><a href="/film/onside-kick/"><img loading="lazy" decoding="async" width="320" height="180" src="https://i.ytimg.com/vi/JUkI8oi3Hp4/mqdefault.jpg" srcset="https://i.ytimg.com/vi/JUkI8oi3Hp4/mqdefault.jpg 320w, https://i.ytimg.com/vi/JUkI8oi3Hp4/hqdefault.jpg 480w, https://i.ytimg.com/vi/JUkI8oi3Hp4/sddefault.jpg 640w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 420px" alt="Video: Onside kick on the opening kickoff, recovered by Wells vs Grant (sophomore season)"><div class="t"><b>Onside kick on the opening kickoff, recovered by Wells vs Grant (sophomore season)</b></div></a><a class="share" href="/film/onside-kick/" data-share-title="Eli Gifford – Onside kick on the opening kickoff, recovered by Wells vs Grant (sophomore season)" aria-label="Share Onside kick on the opening kickoff, recovered by Wells vs Grant (sophomore season)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12M7.5 7.5 12 3l4.5 4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 10H6a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-9a1 1 0 0 0-1-1h-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Share</span></a></li>
+        <li><a href="/film/nelson/" data-yt="s0mk7aM3ILI" data-title="State quarterfinal at Nelson, Nov 13 2026"><span class="pic"><img loading="lazy" width="640" height="360" src="/film/nelson/eli-gifford-kicker-nelson-2026.jpg" alt=""><span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"><path d="M6 3.8v16.4L20 12z"/></svg></span></span><span class="row"><span class="t"><b>State quarterfinal at Nelson</b><span>Nov 13 2026</span></span></span></a></li>
+        <li><a href="/film/grants-pass/" data-yt="JVQpUFi4lrw" data-title="Playoff game in the rain vs Grants Pass, Nov 6 2026"><span class="pic"><img loading="lazy" width="640" height="360" src="/film/grants-pass/eli-gifford-kicker-grants-pass-2026.jpg" alt=""><span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"><path d="M6 3.8v16.4L20 12z"/></svg></span></span><span class="row"><span class="t"><b>Playoff game in the rain vs Grants Pass</b><span>Nov 6 2026</span></span></span></a></li>
+        <li><a href="/film/franklin/" data-yt="ISJCYnYcX6c" data-title="Thursday night at Franklin, Oct 8 2026"><span class="pic"><img loading="lazy" width="640" height="360" src="/film/franklin/eli-gifford-kicker-franklin-2026.jpg" alt=""><span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"><path d="M6 3.8v16.4L20 12z"/></svg></span></span><span class="row"><span class="t"><b>Thursday night at Franklin</b><span>Oct 8 2026</span></span></span></a></li>
+        <li><a href="/film/jefferson/" data-yt="Lr1irbBsDeE" data-title="Kickoffs and a tackle vs Jefferson, Oct 2 2026"><span class="pic"><img loading="lazy" width="640" height="360" src="/film/jefferson/eli-gifford-kicker-jefferson-2026.jpg" alt=""><span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"><path d="M6 3.8v16.4L20 12z"/></svg></span></span><span class="row"><span class="t"><b>Kickoffs and a tackle vs Jefferson</b><span>Oct 2 2026</span></span></span></a></li>
       </ul>
+      <p class="more"><a href="/film/">All 2026 games</a></p>
     </section>
 
     <section aria-labelledby="profile">
@@ -447,7 +482,7 @@
             <tr><th scope="row">Team</th><td><a href="https://fan.hudl.com/usa/or/portland/organization/25676/wells-high-school/team/58068/boys-varsity-football">Ida B. Wells football</a>&nbsp;| 2026 PIL champions&nbsp;| <a href="https://www.ibwathletics.com/football">Wells football contacts</a></td></tr>
             <tr><th scope="row">Jersey</th><td>#21 in 2026&nbsp;| #31 in 2025</td></tr>
             <tr><th scope="row">Varsity</th><td>Starting kicker in 2025 and 2026</td></tr>
-            <tr><th scope="row">Field goal range</th><td><a href="/57-yard-field-goal/">57yd field goal</a> at the Kohl's Cali Winter Showcase&nbsp;| 60yd field goal at the CSK fall camp</td></tr>
+            <tr><th scope="row">Field goal range</th><td><a href="/57-yard-field-goal/">57yd field goal</a> at the Kohl's Cali Winter Showcase&nbsp;| <a href="https://x.com/gifford_eli/status/2112338075049459743">60yd field goal</a> at the CSK fall camp</td></tr>
             <tr><th scope="row">Rating</th><td><a href="https://www.chrissailerkicking.com/player-rankings/eli-gifford/kickers/2028">4.5 <span class="star sg" aria-hidden="true">★</span><span class="vh"> stars</span></a></td></tr>
             <tr><th scope="row">Recognition</th><td>Wells Special Teams Player of the Year - 2026<br>All-league honorable mention - 2026</td></tr>
           </table>
@@ -473,22 +508,22 @@
       <p class="over">Results and schedule</p>
       <h2 id="camps">Camps and showcases</h2>
       <p class="film-intro">Most of my camps are in the Pacific Northwest and on the West Coast, from Seattle to Los Angeles.</p>
-      <div class="grid2">
+      <div class="grid2 camps">
         <div class="card">
           <p class="over" style="margin:0 0 10px">Next up</p>
-          <ul class="ev">
+          <ul class="ev next">
             <li><span class="ev-t">Kohl's Kicking National Underclassman Challenge</span><span class="ev-m">West Palm Beach FL&nbsp;| Jan 2–3 2027</span></li>
             <li><span class="ev-t">Chris Sailer Kicking Vegas 49 National Showcase</span><span class="ev-m">Las Vegas NV&nbsp;| Jan 16–17 2027</span></li>
           </ul>
         </div>
         <div class="card">
           <p class="over" style="margin:0 0 10px">2026 results</p>
-          <ul class="ev">
-            <li><span class="ev-t">Chris Sailer Kicking Seattle Ranking Day</span><span class="ev-m">Kenmore WA&nbsp;| Dec 20 2026</span><span class="ev-x"><span class="win">Field goal competition winner</span> with a <a href="#csk-seattle-fg">45yd field goal in the wind and snow</a></span></li>
-            <li><span class="ev-t">Kohl's Kicking 2026 Cali Winter Showcase</span><span class="ev-m">Los Angeles&nbsp;| Dec 5 2026</span><span class="ev-x"><span class="win">Field goal competition winner</span> with a <a href="#kohls-fg">57yd field goal</a></span></li>
-            <li><span class="ev-t">Chris Sailer Kicking Southern California Fall Camp</span><span class="ev-m">Los Angeles&nbsp;| Oct 18 2026</span><span class="ev-x"><span class="win">Field goal co-champion</span> with a <a href="#csk-champions">60yd field goal</a></span></li>
-            <li><span class="ev-t">Chris Sailer Kicking Underclassmen Invitational</span><span class="ev-m">Los Angeles&nbsp;| June 27–28 2026</span></li>
-            <li><span class="ev-t">Northwest Showcase at Western Oregon University</span><span class="ev-m">June 2026</span><span class="ev-x"><span class="win">Kicker MVP</span> Rivals <a href="https://www.on3.com/rivals/news/mvps-from-the-2026-northwest-showcase-at-western-oregon-university/">article</a></span></li>
+          <ul class="ev done">
+            <li><span class="ev-a"><span class="ev-t">Chris Sailer Kicking Seattle Ranking Day</span><span class="ev-m">Kenmore WA&nbsp;| Dec 20 2026</span></span><span class="ev-x"><span class="win">Field goal competition winner</span> with a <a href="#csk-seattle-fg">45yd field goal in the wind and snow</a></span></li>
+            <li><span class="ev-a"><span class="ev-t">Kohl's Kicking 2026 Cali Winter Showcase</span><span class="ev-m">Los Angeles&nbsp;| Dec 5 2026</span></span><span class="ev-x"><span class="win">Field goal competition winner</span> with a <a href="#kohls-fg">57yd field goal</a></span></li>
+            <li><span class="ev-a"><span class="ev-t">Chris Sailer Kicking Southern California Fall Camp</span><span class="ev-m">Los Angeles&nbsp;| Oct 18 2026</span></span><span class="ev-x"><span class="win">Field goal co-champion</span> with a <a href="#csk-champions">60yd field goal</a></span></li>
+            <li><span class="ev-a"><span class="ev-t">Chris Sailer Kicking Underclassmen Invitational</span><span class="ev-m">Los Angeles&nbsp;| June 27–28 2026</span></span></li>
+            <li><span class="ev-a"><span class="ev-t">Northwest Showcase at Western Oregon University</span><span class="ev-m">June 2026</span></span><span class="ev-x"><span class="win">Kicker MVP</span> Rivals <a href="https://www.on3.com/rivals/news/mvps-from-the-2026-northwest-showcase-at-western-oregon-university/">article</a></span></li>
           </ul>
         </div>
       </div>
@@ -517,33 +552,23 @@
       </div>
     </section>
 
+    <div class="pair">
     <section aria-labelledby="about">
       <p class="over">In my words</p>
       <h2 id="about">About me</h2>
-      <p class="pull">Favorite kicks: long field goals and kickoffs out of the end zone.</p>
-      <div class="grid2 even">
-        <div class="stack">
-          <div class="card prose">
-            <h3>From soccer to kicking</h3>
-            <p>I always wanted to play football, and kicking opened the door. It started with a field goal contest on the soccer team. I won it, then tried out for football.</p>
-            <p>I played club soccer with United PDX from the first year I was old enough, played for Wells too, and took penalty kicks, so I like being the one who scores when the team needs points.</p>
-            <p><strong>Kicking since</strong><br>Since August 2025. The first football I ever kicked was at Wells kicker tryouts, and that fall I was the starting varsity kicker.</p>
-          </div>
-        </div>
-        <div class="stack">
-          <div class="card prose">
-            <h3>Field goals</h3>
-            <p>The offense likes to keep the ball: in 2026, Wells went for two 51 times and went for it on fourth down 27 times. So on Friday nights most of the work is kickoffs, and field goals get charted at ranking camps.</p>
-          </div>
-          <div class="card prose">
-            <h3>Kickoffs</h3>
-            <p>My 2027 goal is to set the Oregon record for touchbacks in a season.</p>
-            <p><strong>Working on:</strong> More hang time on every kickoff.</p>
-            <p><strong>Kickoff coverage:</strong> I want to be the one <a href="/film/coverage-tackle/">making the hit</a>.</p>
-          </div>
-        </div>
+      <div class="prose plain">
+        <p>I played soccer for United PDX and for Wells, then tried out for football. The first football I ever kicked was at Wells tryouts in August 2025, and that fall I was the starting varsity kicker.</p>
+        <p>I want more hang time on every kickoff, and I want to be the one <a href="/film/jefferson/">making the hit</a>. My 2027 goal is to set the Oregon record for touchbacks in a season.</p>
       </div>
     </section>
+
+    <section aria-labelledby="field-goals">
+      <h2 id="field-goals">What about field goals?</h2>
+      <div class="prose plain">
+        <p>The offense likes to keep the ball. In 2026, Wells converted 23 of 27 fourth downs (85%) and 31 of 51 two-point tries (61%), so on Friday nights most of the work is kickoffs. The long field goals come at camps: 57 yards at Kohl's and 60 at Chris Sailer Kicking.</p>
+      </div>
+    </section>
+    </div>
 
     <section aria-labelledby="profiles">
       <p class="over">Online</p>
@@ -551,9 +576,9 @@
       <ul class="links">
         <li><a href="https://www.hudl.com/profile/27627693/eli-gifford">Hudl</a></li>
         <li><a href="https://x.com/gifford_eli">X @gifford_eli</a></li>
-        <li><a href="https://www.youtube.com/@giffordeli2028">YouTube</a></li>
         <li><a href="https://www.chrissailerkicking.com/player-rankings/eli-gifford/kickers/2028">Chris Sailer Kicking</a></li>
         <li><a href="https://www.kohlskicking.com/player-profiles/eli-gifford">Kohl's Kicking</a></li>
+        <li><a href="https://www.youtube.com/@giffordeli2028">YouTube</a></li>
         <li><a href="https://www.maxpreps.com/or/portland/ida-b-wells-trojans/athletes/eli-gifford/?careerid=4153s4uo18766">MaxPreps</a></li>
         <li><a href="https://www.fieldlevel.com/app/profile/eli.gifford.2760063/football">FieldLevel</a></li>
         <li><a href="https://www.ncsasports.org/football-recruiting/oregon/portland/wilson-high-school12/eli-gifford2">NCSA</a></li>
@@ -602,7 +627,7 @@
     });
   });
 </script>
-<script src="/share.js" defer></script>
 <script src="/play.js" defer></script>
+<script src="/film.js" defer></script>
 </body>
 </html>

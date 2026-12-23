@@ -44,27 +44,127 @@
     </video:video>
   </url>
   <url>
+    <loc>https://giffordeli1.github.io/film/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
     <loc>https://giffordeli1.github.io/film/nelson/</loc>
     <lastmod>2026-12-23</lastmod>
     <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/J88NMAb7bfY/maxresdefault.jpg</video:thumbnail_loc>
-      <video:title>Every kickoff at Nelson, 6A quarterfinal: 4 touchbacks | Eli Gifford, Pacific Northwest kicker 2028</video:title>
-      <video:description>Every kickoff I took at Nelson in the 6A state quarterfinal on November 13, in order: 4 touchbacks on 6 kickoffs. The two that weren&#x27;t touchbacks were out-of-bounds kickoffs the coaches called. They were the last 4 of my school-record 40 touchbacks, in the last game of my junior season.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/J88NMAb7bfY</video:player_loc>
-      <video:duration>50</video:duration>
-      <video:publication_date>2026-12-14</video:publication_date>
+      <video:thumbnail_loc>https://giffordeli1.github.io/film/nelson/eli-gifford-kicker-nelson-2026.jpg</video:thumbnail_loc>
+      <video:title>State quarterfinal at Nelson, Nov 13 2026 | Eli Gifford, Class of 2028 kicker</video:title>
+      <video:description>6A state quarterfinal on the road, the last game of my junior season.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/s0mk7aM3ILI</video:player_loc>
+      <video:duration>24</video:duration>
+      <video:publication_date>2026-12-23</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://giffordeli1.github.io/film/grants-pass/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://giffordeli1.github.io/film/grants-pass/eli-gifford-kicker-grants-pass-2026.jpg</video:thumbnail_loc>
+      <video:title>Playoff game in the rain vs Grants Pass, Nov 6 2026 | Eli Gifford, Class of 2028 kicker</video:title>
+      <video:description>First round of the 6A playoffs, in rain all night, with a wet ball.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/JVQpUFi4lrw</video:player_loc>
+      <video:duration>22</video:duration>
+      <video:publication_date>2026-12-23</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://giffordeli1.github.io/film/lincoln/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://giffordeli1.github.io/film/lincoln/eli-gifford-kicker-lincoln-2026.jpg</video:thumbnail_loc>
+      <video:title>Regular-season finale vs Lincoln, Oct 30 2026 | Eli Gifford, Class of 2028 kicker</video:title>
+      <video:description>The last game of the regular season, at home. One kickoff came from the Lincoln 45 after a penalty.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/_n_7EQJT-5g</video:player_loc>
+      <video:duration>16</video:duration>
+      <video:publication_date>2026-12-23</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://giffordeli1.github.io/film/grant/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://giffordeli1.github.io/film/grant/eli-gifford-kicker-grant-2026.jpg</video:thumbnail_loc>
+      <video:title>Under the lights at Grant, Oct 23 2026 | Eli Gifford, Class of 2028 kicker</video:title>
+      <video:description>The last road game of the regular season.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/NOAtu4P198c</video:player_loc>
+      <video:duration>22</video:duration>
+      <video:publication_date>2026-12-23</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://giffordeli1.github.io/film/franklin/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://giffordeli1.github.io/film/franklin/eli-gifford-kicker-franklin-2026.jpg</video:thumbnail_loc>
+      <video:title>Thursday night at Franklin, Oct 8 2026 | Eli Gifford, Class of 2028 kicker</video:title>
+      <video:description>Thursday night game on the road. Both extra points were good.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/ISJCYnYcX6c</video:player_loc>
+      <video:duration>34</video:duration>
+      <video:publication_date>2026-12-23</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://giffordeli1.github.io/film/jefferson/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://giffordeli1.github.io/film/jefferson/eli-gifford-kicker-jefferson-2026.jpg</video:thumbnail_loc>
+      <video:title>Kickoffs and a tackle vs Jefferson, Oct 2 2026 | Eli Gifford, Class of 2028 kicker</video:title>
+      <video:description>Home game. I also made the tackle on one of the kickoff returns.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/Lr1irbBsDeE</video:player_loc>
+      <video:duration>40</video:duration>
+      <video:publication_date>2026-12-23</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://giffordeli1.github.io/film/cleveland/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://giffordeli1.github.io/film/cleveland/eli-gifford-kicker-cleveland-2026.jpg</video:thumbnail_loc>
+      <video:title>Touchbacks all night at Cleveland, Sept 25 2026 | Eli Gifford, Class of 2028 kicker</video:title>
+      <video:description>Road game at the end of September, with at least one kickoff into the end zone in every quarter.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/p3ffsqZ-DWs</video:player_loc>
+      <video:duration>25</video:duration>
+      <video:publication_date>2026-12-23</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://giffordeli1.github.io/film/mcminnville/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://giffordeli1.github.io/film/mcminnville/eli-gifford-kicker-mcminnville-2026.jpg</video:thumbnail_loc>
+      <video:title>Week 3 kickoffs vs McMinnville, Sept 18 2026 | Eli Gifford, Class of 2028 kicker</video:title>
+      <video:description>Third game of the season, at home.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/memZgyG231A</video:player_loc>
+      <video:duration>16</video:duration>
+      <video:publication_date>2026-12-23</video:publication_date>
     </video:video>
   </url>
   <url>
     <loc>https://giffordeli1.github.io/film/roosevelt/</loc>
     <lastmod>2026-12-23</lastmod>
     <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/mpsaw7FxvdQ/maxresdefault.jpg</video:thumbnail_loc>
-      <video:title>6 touchbacks and an extra point vs Roosevelt, Sept 11 home opener | Ida B. Wells kicker Eli Gifford, 2028</video:title>
-      <video:description>My kicks against Roosevelt in the home opener on September 11, in order: 7 kickoffs with 6 touchbacks and 1 of 1 extra points. One more kickoff, which went out of bounds, isn&#x27;t in this video.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/mpsaw7FxvdQ</video:player_loc>
-      <video:duration>64</video:duration>
-      <video:publication_date>2026-12-14</video:publication_date>
+      <video:thumbnail_loc>https://giffordeli1.github.io/film/roosevelt/eli-gifford-kicker-roosevelt-2026.jpg</video:thumbnail_loc>
+      <video:title>Sunset home opener vs Roosevelt, Sept 11 2026 | Eli Gifford, Class of 2028 kicker</video:title>
+      <video:description>Kickoffs at sunset, then an extra point under the lights.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/dVSoJ4Ldr4M</video:player_loc>
+      <video:duration>21</video:duration>
+      <video:publication_date>2026-12-23</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://giffordeli1.github.io/film/mcdaniel/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://giffordeli1.github.io/film/mcdaniel/eli-gifford-kicker-mcdaniel-2026.jpg</video:thumbnail_loc>
+      <video:title>Kickoffs and a run at McDaniel, Sept 4 2026 | Eli Gifford, Class of 2028 kicker</video:title>
+      <video:description>Season opener on the road. The snap on one extra point sailed high, so I picked the ball up and ran, almost a 2-point conversion.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/LaYKAYER8Y8</video:player_loc>
+      <video:duration>25</video:duration>
+      <video:publication_date>2026-12-23</video:publication_date>
     </video:video>
   </url>
   <url>
