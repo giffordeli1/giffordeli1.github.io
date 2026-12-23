@@ -4,7 +4,7 @@
         xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://giffordeli1.github.io/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <image:image>
       <image:loc>https://giffordeli1.github.io/eli-gifford-kicker-class-of-2028-ida-b-wells.jpg</image:loc>
     </image:image>
@@ -17,7 +17,7 @@
   </url>
   <url>
     <loc>https://giffordeli1.github.io/reel/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <video:video>
       <video:thumbnail_loc>https://giffordeli1.github.io/eli-gifford-kicker-class-of-2028-highlights.jpg</video:thumbnail_loc>
       <video:title>Eli Gifford, Kicker: 2026 Highlights, Ida B. Wells HS (Portland, OR)</video:title>
@@ -29,11 +29,11 @@
   </url>
   <url>
     <loc>https://giffordeli1.github.io/stats/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://giffordeli1.github.io/57-yard-field-goal/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <video:video>
       <video:thumbnail_loc>https://giffordeli1.github.io/eli-gifford-57-yard-field-goal-kohls-2026-poster.jpg</video:thumbnail_loc>
       <video:title>Eli Gifford – 57-yard field goal, Kohl's Kicking 2026 Cali Winter Showcase</video:title>
@@ -45,7 +45,7 @@
   </url>
   <url>
     <loc>https://giffordeli1.github.io/film/nelson/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/J88NMAb7bfY/maxresdefault.jpg</video:thumbnail_loc>
       <video:title>Every kickoff at Nelson, 6A quarterfinal: 4 touchbacks | Eli Gifford, Pacific Northwest kicker 2028</video:title>
@@ -57,7 +57,7 @@
   </url>
   <url>
     <loc>https://giffordeli1.github.io/film/roosevelt/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/mpsaw7FxvdQ/maxresdefault.jpg</video:thumbnail_loc>
       <video:title>6 touchbacks and an extra point vs Roosevelt, Sept 11 home opener | Ida B. Wells kicker Eli Gifford, 2028</video:title>
@@ -69,7 +69,7 @@
   </url>
   <url>
     <loc>https://giffordeli1.github.io/film/coverage-tackle/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/yCj2GdCO6s8/maxresdefault.jpg</video:thumbnail_loc>
       <video:title>Kickoff coverage tackle vs Jefferson, Oct 2 | Eli Gifford, kicker, Class of 2028</video:title>
@@ -81,7 +81,7 @@
   </url>
   <url>
     <loc>https://giffordeli1.github.io/film/high-snap-run/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/o8oF_YUXpkw/maxresdefault.jpg</video:thumbnail_loc>
       <video:title>High snap, ran it for almost a 2-point conversion at McDaniel | Eli Gifford, kicker, Class of 2028, Oregon</video:title>
@@ -93,7 +93,7 @@
   </url>
   <url>
     <loc>https://giffordeli1.github.io/film/onside-kick/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/JUkI8oi3Hp4/maxresdefault.jpg</video:thumbnail_loc>
       <video:title>Onside kickoff vs Grant, sophomore season | Eli Gifford, kicker, Class of 2028</video:title>
@@ -105,6 +105,6 @@
   </url>
   <url>
     <loc>https://giffordeli1.github.io/film/csk-seattle-45yd-field-goal/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
 </urlset>
