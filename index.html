@@ -61,7 +61,7 @@
       "name": "Eli Gifford – Class of 2028 Kicker, Ida B. Wells HS (Portland, Oregon)",
       "inLanguage": "en-US",
       "dateCreated": "2026-11-23T19:59:24-08:00",
-      "dateModified": "2026-12-15T08:00:00-08:00",
+      "dateModified": "2026-12-23T12:00:00-08:00",
       "mainEntity": {"@id": "https://giffordeli1.github.io/#eli"},
       "primaryImageOfPage": {"@type": "ImageObject", "url": "https://giffordeli1.github.io/eli-gifford-kicker-class-of-2028-ida-b-wells.jpg", "width": 1200, "height": 630}
     },
@@ -91,7 +91,7 @@
         "Wells Special Teams Player of the Year (2026)",
         "Wells single-season record: 40 touchbacks (2026)",
         "4.5-star kicker, Class of 2028 (December 2026)",
-        "Field goal competition winner, Chris Sailer Kicking Seattle Ranking Event (December 2026)",
+        "Field goal competition winner, Chris Sailer Kicking Seattle Ranking Day (December 2026)",
         "Field goal competition winner, Kohl's Kicking 2026 Cali Winter Showcase (December 2026)",
         "Field goal co-champion, Chris Sailer Kicking Southern California Fall Camp (October 2026)",
         "Kicker MVP, Northwest Showcase at Western Oregon University (June 2026)",
@@ -163,6 +163,8 @@
   .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 22px; padding: 0; list-style: none; }
   .chips li { background: var(--chip); border: 1px solid var(--chip-line); border-radius: 999px; padding: 6px 12px; font-size: .92rem; white-space: normal; }
   .chips b { color: var(--gold); font-weight: 700; }
+  .chips a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  .nb { white-space: nowrap; }
   .sg { font-size: .88em; }
   .star { color: #c9a227; }
   .vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
@@ -296,6 +298,23 @@
     .cta .btn-gold { grid-column: 1 / -1; }
   }
 
+  /* The camp blocks: side by side on a computer, two by two on a tablet */
+  @media (min-width: 641px) {
+    .camps4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0 18px; padding-top: 40px; }
+    .camps4 section { display: grid; grid-template-rows: subgrid; grid-row: span 3; gap: 0; padding: 0; }
+    .camps4 h2 { font-size: 1.08rem; line-height: 1.32; margin: 0 0 12px; text-wrap: balance; }
+    .camps4 .champ.media-card, .camps4 .clip { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto 1fr; gap: 12px; }
+    .camps4 .champ img, .camps4 .clip video { aspect-ratio: 1078 / 1350 !important; object-fit: contain; background: #0b0f0d; }
+    .camps4 .prose, .camps4 figcaption { font-size: .95rem; line-height: 1.5; }
+  }
+  @media (min-width: 641px) and (max-width: 1099px) { .camps4 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 18px; } .camps4 section:nth-child(n+3) { margin-top: 30px; } }
+
+  .play { place-items: end center; padding-bottom: 5%; }
+  @media (max-width: 640px) { .play span { width: 58px; height: 58px; } .play svg { width: 22px; height: 22px; } }
+
+  h2, .ev-t { text-wrap: balance; }
+  @media (pointer: coarse) { td a, .ev-x a, figcaption a, .more a, footer a { display: inline-block; padding: 3px 0; } .chips a { padding: 5px 0; } }
+
   /* Print: a one-page sheet for coaches */
   @media print {
     @page { margin: 14mm; }
@@ -332,11 +351,11 @@
         <ul class="chips" aria-label="Key facts">
           <li><b>4.5<span class="sg" aria-hidden="true">★</span><span class="vh"> stars</span> Kicker</b> | Class of 2028</li>
           <li class="size"><b>6'1"</b> | 190 lb</li>
-          <li><b>40 touchbacks in 2026</b> | Wells single-season record</li>
+          <li><b><a href="/stats/">40 touchbacks in 2026</a></b> | Wells single-season record</li>
           <li><b>Special Teams Player of the Year</b> | Wells 2026</li>
           <li><b>Field goal competition winner</b> | CSK Seattle Dec 2026 | 45yd field goal in the wind and snow</li>
-          <li><b>Field goal competition winner</b> | Kohl's Cali Winter Showcase Dec 2026 | 57yd</li>
-          <li><b>Field goal co-champion</b> | CSK LA fall camp Oct 2026 | 60yd</li>
+          <li><b>Field goal competition winner</b> | Kohl's Cali Winter Showcase <span class="nb">Dec 2026 | <a href="/57-yard-field-goal/">57yd</a></span></li>
+          <li><b>Field goal co-champion</b> | CSK LA fall camp <span class="nb">Oct 2026 | 60yd</span></li>
           <li><b>K MVP</b> | Northwest Showcase Jun 2026</li>
         </ul>
       </div>
@@ -354,12 +373,13 @@
   </section>
 
   <div class="wrap content">
+    <div class="camps4">
     <section aria-labelledby="csk-seattle-fg">
       <p class="over">Camp photo | Dec 20 2026</p>
-      <h2 id="csk-seattle-fg">Field goal competition winner | 2026 Chris Sailer Kicking Seattle Ranking Event</h2>
+      <h2 id="csk-seattle-fg">Field goal competition winner | 2026 Chris Sailer Kicking Seattle Ranking Day</h2>
       <figure class="card champ media-card">
-        <img src="/eli-gifford-csk-seattle-fg-competition-winner-2026.jpg" width="1078" height="1350" loading="lazy" decoding="async" alt="My 45yd field goal in the wind and snow at the Chris Sailer Kicking Seattle Ranking Event, Dec 20 2026">
-        <figcaption>Field goal competition winner at the Chris Sailer Kicking Seattle Ranking Event with a 45yd field goal in the wind and snow. Class of 2028.</figcaption>
+        <img src="/eli-gifford-csk-seattle-fg-competition-winner-2026.jpg" width="1078" height="1350" loading="lazy" decoding="async" alt="My 45yd field goal in the wind and snow at the Chris Sailer Kicking Seattle Ranking Day, Dec 20 2026">
+        <figcaption>Field goal competition winner at the Chris Sailer Kicking Seattle Ranking Day with a 45yd field goal in the wind and snow. Class of 2028.</figcaption>
       </figure>
     </section>
 
@@ -401,9 +421,11 @@
       </figure>
     </section>
 
+    </div>
+
     <section aria-labelledby="film">
       <h2 id="film">Game film</h2>
-      <p class="film-intro">Every kick from two 2026 games, kickoffs and touchbacks, extra points (PATs) and special teams plays, plus an onside kick from the 2025 season.</p>
+      <p class="film-intro">Kickoffs and touchbacks from two 2026 games, extra points (PATs) and special teams plays, plus an onside kick from the 2025 season.</p>
       <ul class="film">
 
         <li><a href="https://www.youtube.com/watch?v=M8sH_aV6Lxw"><img loading="lazy" decoding="async" width="320" height="180" src="https://i.ytimg.com/vi/M8sH_aV6Lxw/mqdefault.jpg" srcset="https://i.ytimg.com/vi/M8sH_aV6Lxw/mqdefault.jpg 320w, https://i.ytimg.com/vi/M8sH_aV6Lxw/hqdefault.jpg 480w, https://i.ytimg.com/vi/M8sH_aV6Lxw/sddefault.jpg 640w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 420px" alt="Video: 2026 junior season highlights: school-record 40 touchbacks"><div class="t"><b>2026 junior season highlights: school-record 40 touchbacks</b></div></a><a class="share" href="/reel/" data-share-title="Eli Gifford – 2026 junior season highlights: school-record 40 touchbacks" aria-label="Share 2026 junior season highlights: school-record 40 touchbacks"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12M7.5 7.5 12 3l4.5 4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 10H6a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-9a1 1 0 0 0-1-1h-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Share</span></a></li>
@@ -423,14 +445,14 @@
         <div class="card">
           <table>
             <tr><th scope="row">Position</th><td>Kicker&nbsp;| Placekicker and kickoff specialist&nbsp;| Right-footed</td></tr>
-            <tr><th scope="row">Class</th><td>2028</td></tr>
+            <tr><th scope="row">Class</th><td>2028&nbsp;| Uncommitted</td></tr>
             <tr><th scope="row">Size</th><td>6'1" 190lbs</td></tr>
             <tr><th scope="row">School</th><td><a href="https://ibw.pps.net/">Ida B. Wells High School</a> (formerly Wilson High)&nbsp;| Portland Oregon</td></tr>
-            <tr><th scope="row">Team</th><td><a href="https://fan.hudl.com/usa/or/portland/organization/25676/wells-high-school/team/58068/boys-varsity-football">Ida B. Wells football</a>&nbsp;| 2026 PIL champions</td></tr>
+            <tr><th scope="row">Team</th><td><a href="https://fan.hudl.com/usa/or/portland/organization/25676/wells-high-school/team/58068/boys-varsity-football">Ida B. Wells football</a>&nbsp;| 2026 PIL champions&nbsp;| <a href="https://www.ibwathletics.com/football">Wells football contacts</a></td></tr>
             <tr><th scope="row">Jersey</th><td>#21 in 2026&nbsp;| #31 in 2025</td></tr>
             <tr><th scope="row">Varsity</th><td>Starting kicker in 2025 and 2026</td></tr>
             <tr><th scope="row">Records</th><td>Single-season school record - 40 touchbacks</td></tr>
-            <tr><th scope="row">Kickoffs</th><td><a href="/stats/">71 kickoffs in 2026</a>&nbsp;| 40 touchbacks&nbsp;| 56% touchback rate</td></tr>
+            <tr><th scope="row">Kickoffs</th><td>40 touchbacks in 2026&nbsp;| <a href="/stats/">every kickoff on the stats page</a></td></tr>
             <tr><th scope="row">Field goal range</th><td><a href="/57-yard-field-goal/">57yd field goal</a> at the Kohl's Cali Winter Showcase&nbsp;| 60yd field goal at the CSK fall camp</td></tr>
             <tr><th scope="row">Rating</th><td><a href="https://www.chrissailerkicking.com/player-rankings/eli-gifford/kickers/2028">4.5 <span class="star sg" aria-hidden="true">★</span><span class="vh"> stars</span></a></td></tr>
             <tr><th scope="row">Recognition</th><td>Wells Special Teams Player of the Year - 2026<br>All-league honorable mention - 2026</td></tr>
@@ -456,19 +478,19 @@
     <section aria-labelledby="camps">
       <p class="over">Results and schedule</p>
       <h2 id="camps">Camps and showcases</h2>
-      <p class="film-intro">Most of my camps are in the Pacific Northwest and on the West Coast, from Seattle and Kirkland to Los Angeles.</p>
+      <p class="film-intro">Most of my camps are in the Pacific Northwest and on the West Coast, from Seattle to Los Angeles.</p>
       <div class="grid2">
         <div class="card">
           <p class="over" style="margin:0 0 10px">Next up</p>
           <ul class="ev">
-            <li><span class="ev-t">Chris Sailer Kicking Vegas 49 National Showcase</span><span class="ev-m">Las Vegas NV&nbsp;| Jan 16–17 2027</span></li>
             <li><span class="ev-t">Kohl's Kicking National Underclassman Challenge</span><span class="ev-m">West Palm Beach FL&nbsp;| Jan 2–3 2027</span></li>
+            <li><span class="ev-t">Chris Sailer Kicking Vegas 49 National Showcase</span><span class="ev-m">Las Vegas NV&nbsp;| Jan 16–17 2027</span></li>
           </ul>
         </div>
         <div class="card">
           <p class="over" style="margin:0 0 10px">2026 results</p>
           <ul class="ev">
-            <li><span class="ev-t">Chris Sailer Kicking Seattle Ranking Event</span><span class="ev-m">Kenmore WA&nbsp;| Dec 20 2026</span><span class="ev-x"><span class="win">Field goal competition winner</span> with a <a href="#csk-seattle-fg">45yd field goal in the wind and snow</a></span></li>
+            <li><span class="ev-t">Chris Sailer Kicking Seattle Ranking Day</span><span class="ev-m">Kenmore WA&nbsp;| Dec 20 2026</span><span class="ev-x"><span class="win">Field goal competition winner</span> with a <a href="#csk-seattle-fg">45yd field goal in the wind and snow</a></span></li>
             <li><span class="ev-t">Kohl's Kicking 2026 Cali Winter Showcase</span><span class="ev-m">Los Angeles&nbsp;| Dec 5 2026</span><span class="ev-x"><span class="win">Field goal competition winner</span> with a <a href="#kohls-fg">57yd field goal</a></span></li>
             <li><span class="ev-t">Chris Sailer Kicking Southern California Fall Camp</span><span class="ev-m">Los Angeles&nbsp;| Oct 18 2026</span><span class="ev-x"><span class="win">Field goal co-champion</span> with a <a href="#csk-champions">60yd field goal</a></span></li>
             <li><span class="ev-t">Chris Sailer Kicking Underclassmen Invitational</span><span class="ev-m">Los Angeles&nbsp;| June 27–28 2026</span></li>
@@ -485,7 +507,7 @@
         <div class="card">
           <table>
             <tr><th scope="row">GPA</th><td>3.76 weighted&nbsp;| 3.7 unweighted<br>School honor roll</td></tr>
-            <tr><th scope="row">Tests</th><td>SAT and ACT not yet taken</td></tr>
+            <tr><th scope="row">Tests</th><td>SAT and ACT not yet taken&nbsp;| Transcript on request</td></tr>
             <tr><th scope="row">AP classes</th><td>AP Chemistry, AP English Language and Composition and AP Microeconomics this year&nbsp;| AP Human Geography completed</td></tr>
             <tr><th scope="row">NCAA Eligibility Center</th><td>ID 2502518892</td></tr>
           </table>
@@ -552,7 +574,6 @@
       <ul class="links">
         <li><a href="https://ibw.pps.net/">Ida B. Wells High School</a></li>
         <li><a href="https://www.ibwathletics.com/">Ida B. Wells Athletics</a></li>
-        <li><a href="https://www.ibwathletics.com/football">Wells football contacts</a></li>
         <li><a href="https://www.maxpreps.com/or/portland/ida-b-wells-trojans/football/">Team schedule and results</a></li>
         <li><a href="https://www.instagram.com/ibwfootball/">Guardians Football on Instagram</a></li>
         <li><a href="https://x.com/IBWFootball">Guardians Football on X</a></li>
@@ -566,7 +587,7 @@
 </main>
 
 <footer class="site wrap">
-  Updated <time datetime="2026-12-15">December 15, 2026</time> · <a href="https://giffordeli1.github.io/reel/">giffordeli1.github.io/reel always opens the newest reel</a>
+  Updated <time datetime="2026-12-23">December 23, 2026</time> · <a href="https://giffordeli1.github.io/reel/">giffordeli1.github.io/reel always opens the newest reel</a>
 </footer>
 
 <script>
