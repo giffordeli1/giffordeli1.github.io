@@ -48,7 +48,7 @@
       f.src = f.src + (f.src.indexOf('?') < 0 ? '?' : '&') + 'autoplay=1&playsinline=1';
     });
     var i = document.createElement('img');
-    i.alt = '';
+    i.alt = f.title || 'Video';
     i.src = f.dataset.poster || 'https://i.ytimg.com/vi/' + id + '/maxresdefault.jpg';
     i.onerror = function () { i.onerror = null; i.src = 'https://i.ytimg.com/vi/' + id + '/hqdefault.jpg'; };
     b.insertBefore(i, b.firstChild);
