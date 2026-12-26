@@ -202,14 +202,26 @@
   </url>
   <url>
     <loc>https://giffordeli1.github.io/film/onside-kick/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/JUkI8oi3Hp4/maxresdefault.jpg</video:thumbnail_loc>
-      <video:title>Onside kickoff vs Grant, sophomore season | Eli Gifford, kicker, Class of 2028</video:title>
-      <video:description>The opening kickoff of the game against Grant on October 9, 2025: an onside kick, recovered by Wells. I wore #31 as a sophomore.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/JUkI8oi3Hp4</video:player_loc>
-      <video:duration>11</video:duration>
-      <video:publication_date>2026-11-15</video:publication_date>
+      <video:thumbnail_loc>https://giffordeli1.github.io/eli-gifford-onside-kick-grant-2025-poster.jpg</video:thumbnail_loc>
+      <video:title>Onside kick to open the game vs Grant, Oct 9 2025 | Eli Gifford, Class of 2028 kicker</video:title>
+      <video:description>Onside kick on the opening kickoff against Grant, Oct 9 2025, recovered by Wells.</video:description>
+      <video:content_loc>https://giffordeli1.github.io/eli-gifford-onside-kick-grant-2025.mp4</video:content_loc>
+      <video:duration>9</video:duration>
+      <video:publication_date>2026-12-26T00:47:00-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://giffordeli1.github.io/film/60-yard-field-goal-practice/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://giffordeli1.github.io/eli-gifford-60-yard-field-goal-practice-2026-poster.jpg</video:thumbnail_loc>
+      <video:title>First 60-yard field goal, June 2026 practice | Eli Gifford, Class of 2028 kicker</video:title>
+      <video:description>First 60-yard field goal, off the turf in practice on the Ida B. Wells field, June 2026.</video:description>
+      <video:content_loc>https://giffordeli1.github.io/eli-gifford-60-yard-field-goal-practice-2026.mp4</video:content_loc>
+      <video:duration>5</video:duration>
+      <video:publication_date>2026-12-25T23:56:00-08:00</video:publication_date>
     </video:video>
   </url>
   <url>
