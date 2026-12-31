@@ -17,6 +17,34 @@
   var ARROW = '<span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round">' +
     '<path d="M6 3.8v16.4L20 12z"/></svg></span>';
 
+  // Captions stay off until the viewer turns them on: YouTube shows them by itself when a film starts without sound (Eric, 2026-12-30).
+  var YT = 'https://www.youtube-nocookie.com';
+  function tell(f, m) { if (f.contentWindow) { f.contentWindow.postMessage(JSON.stringify(m), YT); } }
+  function noCaptions(f) { tell(f, { event: 'command', func: 'unloadModule', args: ['captions'] }); }
+  document.addEventListener('load', function (e) {
+    var f = e.target, n = 0;
+    if (!f || f.tagName !== 'IFRAME' || !/youtube-nocookie\.com\/embed\/.*enablejsapi=1/.test(f.src)) { return; }
+    f.heard = f.quiet = false;
+    (function ask() {                                         // the player answers once it is ready
+      if (f.heard || n > 40 || !f.isConnected) { return; }
+      n += 1;
+      tell(f, { event: 'listening', id: 1 });
+      setTimeout(ask, 250);
+    }());
+  }, true);
+  window.addEventListener('message', function (e) {
+    if (e.origin !== YT) { return; }
+    var d, f = [].slice.call(document.querySelectorAll('iframe')).filter(function (x) { return x.contentWindow === e.source; })[0];
+    if (!f || f.quiet) { return; }
+    try { d = JSON.parse(e.data); } catch (x) { return; }
+    f.heard = true;
+    if (d.event === 'onReady') { noCaptions(f); }
+    if (d.info && d.info.playerState === 1) {                 // only as it starts, so that a later tap on CC counts
+      f.quiet = true;
+      [0, 400, 1200].forEach(function (t) { setTimeout(function () { noCaptions(f); }, t); });
+    }
+  });
+
   function cover(player, label, start) {
     var b = document.createElement('button');
     b.type = 'button';
@@ -45,7 +73,7 @@
     if (!id) { return; }
     var b = cover(f, 'Play: ' + (f.title || 'the video'), function () {
       f.allow = 'autoplay; ' + f.allow;
-      f.src = f.src + (f.src.indexOf('?') < 0 ? '?' : '&') + 'autoplay=1&playsinline=1';
+      f.src = f.src + (f.src.indexOf('?') < 0 ? '?' : '&') + 'autoplay=1&playsinline=1&enablejsapi=1';
     });
     var i = document.createElement('img');
     i.alt = f.title || 'Video';

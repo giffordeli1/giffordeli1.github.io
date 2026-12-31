@@ -32,7 +32,7 @@
         box.className = 'player';
         if (a.dataset.yt) {
           p = document.createElement('iframe');
-          p.src = 'https://www.youtube-nocookie.com/embed/' + a.dataset.yt + '?autoplay=1&mute=1&rel=0&playsinline=1';
+          p.src = 'https://www.youtube-nocookie.com/embed/' + a.dataset.yt + '?autoplay=1&mute=1&rel=0&playsinline=1&enablejsapi=1';
           p.title = a.dataset.title;
           p.allow = 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture';
           p.allowFullscreen = true;
