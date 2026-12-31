@@ -20,7 +20,7 @@
   // Captions stay off until the viewer turns them on: YouTube shows them by itself when a film starts without sound (Eric, 2026-12-30).
   var YT = 'https://www.youtube-nocookie.com';
   function tell(f, m) { if (f.contentWindow) { f.contentWindow.postMessage(JSON.stringify(m), YT); } }
-  function noCaptions(f) { tell(f, { event: 'command', func: 'unloadModule', args: ['captions'] }); }
+  function noCaptions(f) { tell(f, { event: 'command', func: 'setOption', args: ['captions', 'track', {}] }); }
   document.addEventListener('load', function (e) {
     var f = e.target, n = 0;
     if (!f || f.tagName !== 'IFRAME' || !/youtube-nocookie\.com\/embed\/.*enablejsapi=1/.test(f.src)) { return; }
